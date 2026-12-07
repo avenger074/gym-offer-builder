@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Example mid-tier gym",
+    "area": "Sweifieh, Amman",
+    "monthlyPrice": 35,
+    "capacityUse": 0.4
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "both",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": true,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "C": 8,
+    "H": 7,
+    "f": 0.015,
+    "g": 0.08,
+    "S_free": 0,
+    "r": 0.5,
+    "churn": 0.12,
+    "minMarginPct": 0.4,
+    "targetRatio": 3
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 99,
+      "W": 6,
+      "S": 0,
+      "M": 35
+    },
+    {
+      "id": "core",
+      "P": 179,
+      "W": 8,
+      "S": 4,
+      "M": 45
+    },
+    {
+      "id": "vip",
+      "P": 349,
+      "W": 8,
+      "S": 16,
+      "M": 79
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "deskPain",
+      "noResults",
+      "womenOnly",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "buddyPass",
+      "officeMobility"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "challenge"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "I joined a gym before and quit after 3 weeks.",
+      "I don't know what to do on the machines.",
+      "I eat lunch out every day because of work.",
+      "My back hurts from sitting all day."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Chains near Sweifieh (Gold's Gym, VEGA) advertise New Year and end-of-year discounts. No ad speaks to beginners, names the desk job, or offers a guarantee."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Feel fit and confident in their clothes again after years at a desk.",
+      "ar": "أن يستعيد لياقته وثقته بملابسه بعد سنوات على المكتب."
+    },
+    "usp": {
+      "en": "An 8-week coached cohort for desk workers: 45-minute sessions, a written plan, and a free month if they show up and don't progress.",
+      "ar": "دفعة مدرّبة لمدة 8 أسابيع للموظفين: حصص 45 دقيقة، وخطة مكتوبة، وشهر مجاني إذا التزموا ولم يتقدّموا."
+    },
+    "bigIdea": {
+      "en": "Desk to fit in 8 weeks.",
+      "ar": "من المكتب إلى اللياقة خلال 8 أسابيع."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "desk workers",
+        "ar": "الموظفين"
+      },
+      "need": {
+        "en": "want a plan that fits their workday",
+        "ar": "يريدون خطة تناسب دوامهم"
+      }
+    },
+    "firstStep": "freeInbody",
+    "radiusKm": 5,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت للجيم؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": true
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، أول جلسة إلك لحالك مع المدرب.",
+        "test": true
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ المشكلة مش فيك، ما حدا كان يتابعك.",
+        "test": true
+      },
+      {
+        "text": "بتطلع من الشغل هلكان؟ هالبرنامج معمول لإلك بالزبط.",
+        "test": false
+      },
+      {
+        "text": "ما عندك وقت؟ ولا حدا عنده. عشان هيك الحصة 45 دقيقة وبس.",
+        "test": false
+      },
+      {
+        "text": "خايف تفوت الجيم وما تعرف شو تعمل؟ منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "كل سنة بتحكي السنة الجاي رح أبلّش؟ يلا هالمرة مع مجموعة بتستناك.",
+        "test": false
+      },
+      {
+        "text": "دوامك بيخلص متأخر؟ في حصص بعد الدوام وعلى آخر الليل.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيسك على InBody كل أسبوعين عشان تشوف الفرق بعينك.",
+        "test": false
+      },
+      {
+        "text": "بدك تتمرني براحتك؟ في حصص للسيدات بس ومع مدرّبات.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "المقاعد محدودة بكل دفعة، عشان المدرب يعرف كل واحد بالاسم.",
+        "test": false
+      },
+      {
+        "text": "تعال مع زملائك من الشغل ووفّروا كلكم.",
+        "test": false
+      },
+      {
+        "text": "من المكتب للياقة بـ 8 أسابيع، بدون ما تقلب حياتك.",
+        "test": false
+      },
+      {
+        "text": "السنة الجديدة بالصويفية بتبلّش بحصة 45 دقيقة. يلا؟",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا يومك كله على المكتب، والجيم صار مكان بتتردد تفوته، هالبرنامج إلك. 8 أسابيع، 3 حصص بالأسبوع، كل حصة 45 دقيقة. مدرب بيكتبلك خطتك، وبيتابعك عالواتساب كل أسبوع، ومنقيسك على InBody عشان تشوف الفرق بعينك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. اللقطة الأولى: العضو على مكتبه. الثانية: أول يوم إله بالنادي. الثالثة: هلأ بعد الأسابيع الثمانية. السؤال اللي بنسأله: شو كان مخوّفك قبل ما تبلّش، وشو تغيّر؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز فحص InBody المجاني وجلستك مع المدرب، المقاعد محدودة."
+  }
+}

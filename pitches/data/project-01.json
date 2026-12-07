@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "PROJECT 01 GYM",
+    "area": "Hekmat Al-Massri St 20",
+    "monthlyPrice": 55,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 7,
+    "H": 10,
+    "g": 0.06,
+    "r": 0.55,
+    "churn": 0.1
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 85,
+      "W": 6,
+      "S": 0,
+      "M": 55
+    },
+    {
+      "id": "core",
+      "P": 135,
+      "W": 8,
+      "S": 3,
+      "M": 55
+    },
+    {
+      "id": "vip",
+      "P": 240,
+      "W": 8,
+      "S": 10,
+      "M": 65
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "physique",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 8,
+    "timeDelay": 4,
+    "effort": 4
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "officeMobility",
+      "mealOutGuide",
+      "inbodyExtra"
+    ],
+    "riskTolerance": "medium",
+    "guaranteeId": "conditionalRefund",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "programme"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "The owner welcomed me personally.",
+      "The coaches really care.",
+      "Very clean, with a view over the city.",
+      "I don't want to be just a number."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Project 01 runs no Meta ads. Chains push New Year and year-end discounts. None can offer what Project 01's reviews describe: the owner personally welcoming each member."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Be coached by someone who actually cares whether they show up and progress.",
+      "ar": "أن يدرّبه شخص يهتم فعلاً بحضوره وتقدّمه."
+    },
+    "usp": {
+      "en": "An owner-led 8-week physique programme: the owner meets every new member, and you get your money back if you attend and don't progress.",
+      "ar": "برنامج لبناء الجسم لمدة 8 أسابيع بإشراف صاحب النادي: يقابل كل عضو جديد بنفسه، وتسترد مالك إذا التزمت ولم تتقدّم."
+    },
+    "bigIdea": {
+      "en": "Not a number. A name.",
+      "ar": "لست رقماً. أنت اسم."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "professionals",
+        "ar": "المهنيين"
+      },
+      "need": {
+        "en": "don't want to be just a number",
+        "ar": "لا يريدون أن يكونوا مجرد رقم"
+      }
+    },
+    "firstStep": "freeInbody",
+    "radiusKm": 5,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "بالجيمات الكبيرة إنت رقم. هون صاحب الجيم بيستقبلك بنفسه.",
+        "test": true
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك.",
+        "test": true
+      },
+      {
+        "text": "8 أسابيع لجسم أقوى، مع مدربين بيهمهم إذا جيت ولا لأ.",
+        "test": true
+      },
+      {
+        "text": "جيم نضيف، ومطلّ على البلد، وناس بتعرفك بالاسم.",
+        "test": false
+      },
+      {
+        "text": "بدك عضل مش بس وزن أقل؟ البرنامج مبني على هالشي.",
+        "test": false
+      },
+      {
+        "text": "تقييم 4.9 من 118 مراجعة مش صدفة. تعال شوف ليش.",
+        "test": false
+      },
+      {
+        "text": "سجّل بالفورم، وصاحب الجيم بيتصل فيك.",
+        "test": false
+      },
+      {
+        "text": "منقيسك على InBody كل أسبوعين عشان تشوف الفرق بعينك.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ هون إذا غبت، حدا رح يسأل عنك.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتبني جسمك.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "مش رياضي؟ ممتاز. هالبرنامج إلك.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة، عشان كل واحد ياخد وقته.",
+        "test": false
+      },
+      {
+        "text": "الميزان مش كل إشي. خلّي InBody يحكيلك الحقيقة.",
+        "test": false
+      },
+      {
+        "text": "مش رقم. إنت اسم.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "founderStory",
+        "text": "صاحب الجيم بيحكي للكاميرا: بالجيمات الكبيرة الواحد بيفوت وبيطلع وما حدا بيعرف اسمه. هون أنا بستقبل كل عضو جديد بنفسي. عملنا برنامج 8 أسابيع لبناء الجسم، مع مدربين بيتابعوك، وقياس InBody كل أسبوعين، وإذا التزمت وما شفت تقدّم، بترجعلك مصاريك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: أول يوم إله وصاحب الجيم بيستقبله. الثانية: بالتمرين مع المدرب. الثالثة: بعد ستة أسابيع والبلد ورا الشباك. السؤال اللي بنسأله: شو اللي خلاك تحس إنك مش مجرد رقم هون؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل بالفورم قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
+      }
+    ],
+    "cta": "احجز فحص InBody المجاني، وصاحب الجيم بيستقبلك بنفسه."
+  },
+  "meta": {
+    "slug": "project-01",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/PROJECT+01+GYM+Hekmat+Al-Massri+Amman/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Project%2001%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.9,
+      "reviews": 118,
+      "url": "https://www.google.com/maps/search/PROJECT+01+GYM+Hekmat+Al-Massri+Amman/"
+    },
+    "gapTag": "owner-led",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": false,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Hekmat Al-Massri St, Amman",
+      "ar": "شارع حكمت المصري، عمّان"
+    },
+    "angle": {
+      "en": "An owner-led 8-week physique programme with a results guarantee.",
+      "ar": "برنامج لبناء الجسم مدته 8 أسابيع بإشراف صاحب النادي، مع ضمان للنتائج."
+    },
+    "found": {
+      "en": [
+        "Rated 4.9 from 118 reviews, one of the highest ratings in the area.",
+        "Reviews describe the owner, Hamzah, personally welcoming new members, and praise caring coaches, cleanliness and the city view.",
+        "Sign-ups already run through an online form."
+      ],
+      "ar": [
+        "تقييم 4.9 من 118 مراجعة، من أعلى التقييمات في المنطقة.",
+        "المراجعات تصف استقبال صاحب النادي حمزة للأعضاء الجدد بنفسه، وتمدح اهتمام المدربين والنظافة وإطلالة المدينة.",
+        "التسجيل يتم أصلاً عبر نموذج إلكتروني."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Owner-led attention is something chains cannot copy, so put the owner's name on the programme.",
+        "A physique programme with personal-training tiers suits a coaching-led gym.",
+        "Your online form can take cohort applications directly."
+      ],
+      "ar": [
+        "اهتمام صاحب النادي شخصياً ميزة لا تستطيع السلاسل تقليدها، فضعوا اسمه على البرنامج.",
+        "برنامج لبناء الجسم بفئات تدريب خاص يناسب نادياً يقوم على التدريب.",
+        "نموذجكم الإلكتروني يمكنه استقبال طلبات الانضمام للدفعة مباشرة."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices; the owner records a short invitation video; switch the form to cohort applications.",
+        "Weeks 3–10: run the programme with a monthly owner check-in for each member.",
+        "Weeks 11–13: publish physique results with consent, move finishers to monthly, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وتسجيل صاحب النادي فيديو دعوة قصيراً، وتحويل النموذج إلى طلبات انضمام للدفعة.",
+        "الأسابيع 3–10: تشغيل البرنامج مع لقاء شهري بين صاحب النادي وكل عضو.",
+        "الأسابيع 11–13: نشر نتائج بناء الجسم بموافقة الأعضاء، وتحويل الخريجين إلى اشتراك شهري، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What are your monthly and personal-training prices?",
+        "How many personal trainers work with you?",
+        "How many sign-ups does the online form bring each month?"
+      ],
+      "ar": [
+        "كم أسعار الاشتراك الشهري والتدريب الخاص؟",
+        "كم مدرباً خاصاً يعمل معكم؟",
+        "كم تسجيلاً يجلب النموذج الإلكتروني شهرياً؟"
+      ]
+    }
+  }
+}

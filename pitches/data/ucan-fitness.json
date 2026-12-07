@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Ucan fitness",
+    "area": "Wasfi At-Tall St, Khalda",
+    "monthlyPrice": 40,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "mixed",
+    "slots": [
+      "afterWork",
+      "late"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 5,
+    "H": 8,
+    "g": 0.08,
+    "r": 0.45,
+    "churn": 0.13
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 60,
+      "W": 6,
+      "S": 0,
+      "M": 40
+    },
+    {
+      "id": "core",
+      "P": 89,
+      "W": 8,
+      "S": 2,
+      "M": 40
+    },
+    {
+      "id": "vip",
+      "P": 160,
+      "W": 8,
+      "S": 8,
+      "M": 50
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 6,
+    "timeDelay": 4,
+    "effort": 4
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "buddyPass",
+      "grocery"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "launch",
+      "avatar": "deskPros",
+      "container": "challenge"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "Modern equipment.",
+      "Very clean.",
+      "I finish work after 9 PM.",
+      "I joined before and quit after a few weeks."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Ucan runs no Meta ads. VEGA and Gold's Gym in Khalda push year-end and New Year discounts. Nobody speaks to people who finish work late."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Get fit even though their day ends when most gyms are closing.",
+      "ar": "أن يستعيد لياقته رغم أن يومه ينتهي حين تغلق معظم النوادي."
+    },
+    "usp": {
+      "en": "The late-shift programme: coached sessions from 21:00 to 23:00, open until 1 AM, with a weekly check-in so you don't quit.",
+      "ar": "برنامج الدوام المتأخر: حصص مدرّبة من 9 إلى 11 مساءً، والنادي مفتوح حتى الساعة 1 بعد منتصف الليل، مع متابعة أسبوعية حتى لا تنقطع."
+    },
+    "bigIdea": {
+      "en": "Your gym starts when your day ends.",
+      "ar": "ناديك يبدأ عندما ينتهي يومك."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "people who finish work late",
+        "ar": "من ينهون عملهم متأخرين"
+      },
+      "need": {
+        "en": "can't make it before 9 PM",
+        "ar": "لا يستطيعون الوصول قبل الساعة 9 مساءً"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 5,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "tiktok"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "بتخلّص شغلك بعد الساعة 9؟ حصتك من 9 لـ 11 بالليل.",
+        "test": true
+      },
+      {
+        "text": "الجيم فاتح للساعة 1 بالليل. ما في عذر.",
+        "test": true
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ هالمرة في متابعة كل أسبوع.",
+        "test": true
+      },
+      {
+        "text": "إدارة جديدة بيو كان، وبداية جديدة إلك.",
+        "test": false
+      },
+      {
+        "text": "شفتات متأخرة؟ تمرين مدرّب على قد وقتك.",
+        "test": false
+      },
+      {
+        "text": "بعد ما يناموا الولاد، الجيم لسا فاتح.",
+        "test": false
+      },
+      {
+        "text": "أجهزة حديثة، وجيم نضيف، بخلدا على وصفي التل.",
+        "test": false
+      },
+      {
+        "text": "دوامك ما إله وقت ثابت؟ 45 دقيقة متى ما خلّصت.",
+        "test": false
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "أزمة السير خلصت؟ هلأ وقت التمرين.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "عشاك متأخر؟ منعلمك شو تاكل بعد التمرين.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوف الفرق.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بدفعة الليل.",
+        "test": false
+      },
+      {
+        "text": "تعال مع صاحبك، التمرين مع حدا بتعرفه أسهل.",
+        "test": false
+      },
+      {
+        "text": "النهار للشغل، والليل إلك.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا يومك بيخلص لما كل الجيمات بتسكّر، هالبرنامج معمول إلك. بيو كان بخلدا، حصص مدرّبة من 9 لـ 11 بالليل، والجيم فاتح للساعة 1. 8 أسابيع، 3 حصص بالأسبوع، كل حصة 45 دقيقة، ومتابعة كل أسبوع عشان ما تبطّل."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: طالع من شغله بالليل. الثانية: بالحصة الساعة 10 مع المدرب. الثالثة: بعد ستة أسابيع وهو مكمّل. السؤال اللي بنسأله: كيف لقيت وقت تتمرن مع شغلك المتأخر؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "دفعة الليل الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز حصتك الليلية الأولى ببلاش."
+  },
+  "meta": {
+    "slug": "ucan-fitness",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Ucan+fitness+Khalda+Amman/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Ucan%20fitness%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.6,
+      "reviews": 309,
+      "url": "https://www.google.com/maps/search/Ucan+fitness+Khalda+Amman/"
+    },
+    "gapTag": "late-hours",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": true,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Wasfi At-Tall St, Khalda",
+      "ar": "شارع وصفي التل، خلدا"
+    },
+    "angle": {
+      "en": "The late-shift programme: coached training for people whose day ends after 9 PM.",
+      "ar": "برنامج الدوام المتأخر: تدريب مع مدرب لمن ينتهي يومه بعد الساعة 9 مساءً."
+    },
+    "found": {
+      "en": [
+        "Rated 4.6 from 309 reviews.",
+        "Under new ownership and management (formerly Active Gym), with Coach Mohammad Al-Tamimi supervising the Khalda branch.",
+        "Open until 1 AM; reviews praise modern equipment and cleanliness, and subscriptions are a frequent review topic."
+      ],
+      "ar": [
+        "تقييم 4.6 من 309 مراجعات.",
+        "إدارة وملكية جديدة (سابقاً Active Gym)، ويشرف المدرب محمد التميمي على فرع خلدا.",
+        "مفتوح حتى الواحدة فجراً، والمراجعات تمدح حداثة المعدات والنظافة، والاشتراكات موضوع متكرر فيها."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Late hours are rare: a 21:00–23:00 programme serves people who finish work late or train after family time.",
+        "New management benefits from a launch offer that resets the gym's story.",
+        "Weekly accountability check-ins answer \"I joined before and quit\", the main risk for an equipment-led gym."
+      ],
+      "ar": [
+        "المواعيد المتأخرة نادرة: برنامج من 21:00 إلى 23:00 يخدم من ينهي عمله متأخراً أو يتمرن بعد وقت العائلة.",
+        "الإدارة الجديدة تستفيد من عرض إطلاق يعيد تقديم قصة النادي.",
+        "المتابعة الأسبوعية تجيب عن «اشتركت قبل هيك وتركت»، وهو الخطر الأكبر لنادٍ يعتمد على المعدات."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices, assign a coach to the 21:00 slot, announce the launch cohort to existing members.",
+        "Weeks 3–10: run the cohort with weekly WhatsApp check-ins and attendance tracking.",
+        "Weeks 11–13: convert finishers, collect reviews mentioning the new management, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وتخصيص مدرب لموعد الساعة 21:00، والإعلان عن دفعة الإطلاق للأعضاء الحاليين.",
+        "الأسابيع 3–10: تشغيل الدفعة مع متابعة أسبوعية عبر واتساب وتسجيل الحضور.",
+        "الأسابيع 11–13: تحويل الخريجين، وجمع مراجعات تذكر الإدارة الجديدة، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What are your monthly and 3-month prices?",
+        "How busy is the gym between 21:00 and 23:00?",
+        "What do you pay a coach per hour for evening shifts?"
+      ],
+      "ar": [
+        "كم أسعار الاشتراك الشهري واشتراك الثلاثة أشهر؟",
+        "كم يكون النادي مزدحماً بين 21:00 و23:00؟",
+        "كم تدفعون للمدرب عن الساعة في المناوبات المسائية؟"
+      ]
+    }
+  }
+}

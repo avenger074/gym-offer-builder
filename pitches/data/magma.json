@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Magma Lifestyle & Fitness Center",
+    "area": "Abdoun, Ahmad Fawzi St",
+    "monthlyPrice": 95,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 3,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 13,
+    "H": 15,
+    "g": 0.08,
+    "r": 0.55,
+    "churn": 0.09
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 145,
+      "W": 6,
+      "S": 0,
+      "M": 95
+    },
+    {
+      "id": "core",
+      "P": 215,
+      "W": 8,
+      "S": 2,
+      "M": 95
+    },
+    {
+      "id": "vip",
+      "P": 390,
+      "W": 8,
+      "S": 10,
+      "M": 115
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "womenOnly",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "app"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "ramadanPlan",
+      "inbodyExtra"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "programme"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "Members stay for years.",
+      "The trainers know what they are doing.",
+      "I don't want to pay before I know it works for me.",
+      "I eat out for work every day."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Magma's own ads (25 Nov, 6 Dec) target holiday visitors with 1-day to 1-month flexible passes. Gold's Gym Abdoun pushes a New Year discount. No ad turns Magma's dietitian, InBody and classes into one programme for locals."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Finally get results with expert help, without guessing or wasting money on a gym they won't use.",
+      "ar": "أن يحقق نتيجة أخيراً بمساعدة خبراء، دون تخمين ودون هدر المال على نادٍ لن يستخدمه."
+    },
+    "usp": {
+      "en": "Everything under one roof as one 8-week programme: an in-house clinical dietitian, InBody tracking and 50+ classes a week, with a free month if you show up and don't progress.",
+      "ar": "كل شيء تحت سقف واحد في برنامج واحد لمدة 8 أسابيع: أخصائية تغذية علاجية، وقياس InBody، وأكثر من 50 حصة أسبوعياً، وشهر مجاني إذا التزمت ولم تتقدّم."
+    },
+    "bigIdea": {
+      "en": "Your whole team, one programme.",
+      "ar": "فريقك كله، في برنامج واحد."
+    },
+    "positioning": {
+      "category": {
+        "en": "fitness center",
+        "ar": "المركز الرياضي"
+      },
+      "who": {
+        "en": "Abdoun professionals",
+        "ar": "المهنيين في عبدون"
+      },
+      "need": {
+        "en": "want expert results, not guesswork",
+        "ar": "يريدون نتيجة بإشراف خبراء لا بالتخمين"
+      }
+    },
+    "firstStep": "paidAssessment",
+    "radiusKm": 4,
+    "ageMin": 25,
+    "ageMax": 40,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch",
+      "youtube"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "أخصائية تغذية، وInBody، وأكتر من 50 حصة بالأسبوع. كلهم ببرنامج واحد.",
+        "test": true
+      },
+      {
+        "text": "ما في تجربة مجانية؟ في أحسن: إذا التزمت وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": true
+      },
+      {
+        "text": "بدك نتيجة بدون تخمين؟ بماجما الخبراء بيمشوا معك 8 أسابيع.",
+        "test": true
+      },
+      {
+        "text": "التقييم الأول بينحسب من سعر البرنامج إذا اشتركت.",
+        "test": false
+      },
+      {
+        "text": "3 طوابق، ومضمار جري، وأكتر من 50 حصة. ما في عذر.",
+        "test": false
+      },
+      {
+        "text": "الأكل نص الشغل. أخصائية التغذية عنا بالمبنى.",
+        "test": false
+      },
+      {
+        "text": "الميزان مش كل إشي. خلّي InBody يحكيلك الحقيقة.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيسك على InBody كل أسبوعين عشان تشوف الفرق بعينك.",
+        "test": false
+      },
+      {
+        "text": "أول جلسة إلك مع أخصائية التغذية، مش مع آلة المشي.",
+        "test": false
+      },
+      {
+        "text": "مش عارف أي حصة تختار من الخمسين؟ المدرب بيختارلك.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "رمضان جاي؟ البرنامج معه خطة لرمضان.",
+        "test": false
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ هالمرة في فريق كامل بيتابعك.",
+        "test": false
+      },
+      {
+        "text": "بعبدون، مركز بيعرف الفرق بين اشتراك وبرنامج.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة، عشان كل واحد ياخد حقه من الفريق.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "مش اشتراك شهري. 8 أسابيع بنتيجة.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "demo",
+        "text": "إذا جربت تتمرن لحالك وما شفت نتيجة، المشكلة غالباً مش بالإرادة، بالخطة. بماجما بعبدون برنامج 8 أسابيع فيه كل إشي: أخصائية تغذية علاجية بتعملك خطة أكل، وقياس InBody كل أسبوعين، وأكتر من 50 حصة بالأسبوع تختار منها، ومدرب بيتابعك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: قعدته الأولى مع أخصائية التغذية. الثانية: قياس InBody. الثالثة: بالحصة بعد ستة أسابيع. السؤال اللي بنسأله: شو الفرق بين إنك تتمرن لحالك وإنك تكون ضمن برنامج؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. احجز تقييمك قبل 3 كانون الثاني، وسعره بينحسب من البرنامج، وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز تقييمك مع InBody وأخصائية التغذية، وسعره بينحسب من البرنامج."
+  },
+  "meta": {
+    "slug": "magma",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Magma+Lifestyle+%26+Fitness+Center+Amman/",
+      "https://magmalifestyle.com/faq",
+      "https://magmalifestyle.com/group-classes",
+      "https://myammanlife.blog/2024/11/27/gyms-in-amman-dabouq-abdoun/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Magma%20Lifestyle%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.5,
+      "reviews": 229,
+      "url": "https://www.google.com/maps/search/Magma+Lifestyle+%26+Fitness+Center+Amman/"
+    },
+    "gapTag": "no-trial",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": false,
+      "reviews": true,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Abdoun, Ahmad Fawzi St",
+      "ar": "عبدون، شارع أحمد فوزي"
+    },
+    "angle": {
+      "en": "Package Magma's dietitian, InBody and classes into a guaranteed 8-week transformation.",
+      "ar": "جمع أخصائية التغذية وفحص InBody والحصص في برنامج تحوّل مضمون مدته 8 أسابيع."
+    },
+    "found": {
+      "en": [
+        "Rated 4.5 from 229 reviews; members describe staying for 12 years and praise knowledgeable trainers.",
+        "Three levels with a running track, 50+ group classes a week, InBody assessments and an in-house clinical dietitian.",
+        "Your FAQ says Magma does not offer free trials; a first-timer can only buy a day pass.",
+        "Female personal trainers and instructors are available on request."
+      ],
+      "ar": [
+        "تقييم 4.5 من 229 مراجعة، وأعضاء يذكرون أنهم مستمرون منذ 12 عاماً ويمدحون خبرة المدربين.",
+        "ثلاثة طوابق مع مضمار جري، وأكثر من 50 حصة جماعية أسبوعياً، وفحوصات InBody، وأخصائية تغذية علاجية داخل النادي.",
+        "صفحة الأسئلة الشائعة تقول إن Magma لا تقدم تجربة مجانية، والمبتدئ يستطيع فقط شراء تذكرة يومية.",
+        "تتوفر مدرّبات خاصات ومدرّبات للحصص الجماعية عند الطلب."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Bundle what you already have (dietitian, InBody, classes) into one programme with a clear result: higher perceived value at almost no new cost.",
+        "Replace the missing trial with a conditional guarantee: less risk for the buyer, protected margin for you.",
+        "A women-professionals track with female coaches reaches people who avoid mixed gyms."
+      ],
+      "ar": [
+        "اجمع ما لديك أصلاً (أخصائية التغذية، InBody، الحصص) في برنامج واحد بنتيجة واضحة: قيمة أعلى في نظر العميل دون تكلفة جديدة تقريباً.",
+        "استبدل غياب التجربة المجانية بضمان مشروط: مخاطرة أقل على المشتري وهامش محمي لك.",
+        "مسار للموظفات مع مدرّبات يصل إلى من يتجنبن النوادي المختلطة."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices, book dietitian hours for the cohort, set InBody at weeks 0, 4 and 8.",
+        "Weeks 3–10: run a 16-person cohort through your existing classes plus 2 private sessions each.",
+        "Weeks 11–13: publish the before/after numbers, move finishers to 6- or 10-month memberships, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وحجز ساعات أخصائية التغذية للدفعة، وتحديد فحوص InBody في الأسابيع 0 و4 و8.",
+        "الأسابيع 3–10: تشغيل دفعة من 16 شخصاً عبر حصصكم الحالية مع جلستين خاصتين لكل عضو.",
+        "الأسابيع 11–13: نشر أرقام قبل وبعد، وتحويل الخريجين إلى عضوية 6 أو 10 أشهر، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What are your 1-, 3- and 6-month prices today?",
+        "What does a dietitian consultation cost you per member?",
+        "What do you pay a personal trainer per session?",
+        "How many new members join in a typical January?"
+      ],
+      "ar": [
+        "ما أسعار اشتراك الشهر والثلاثة والستة أشهر حالياً؟",
+        "كم تكلفكم استشارة أخصائية التغذية لكل عضو؟",
+        "كم تدفعون للمدرب الخاص عن الجلسة؟",
+        "كم عضواً جديداً ينضم عادةً في شهر كانون الثاني؟"
+      ]
+    }
+  }
+}

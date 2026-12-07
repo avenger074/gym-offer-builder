@@ -20,3 +20,27 @@
 - Tool vs pitch: Magma profile loaded into the tool; all 12 displayed tier values (margin, %, LTV, CAC) appear on magma.html.
 - Inspection: BLOCKED operationally — runner requires --base (git). Folder is not a git repo. Awaiting user authorization for a local git baseline. Not inspected yet.
 
+
+## Code inspection, round 1 (fresh Codex session, base 3f9a7b1)
+- Runner result: D:/Users/admin/AppData/Local/Temp/claude/s/044848044162/scratchpad/inspect-pitches/claudex-4xwg3m8k/result.json (codex-cli 0.172.0, gpt-6-luna, read-only).
+- Verdict: REVISE, 2 findings. The inspector found the pricing and engine validation supported by the code.
+  - PITCH-001 (high) garbled Arabic in profile data and pages. **Rejected**: false positive. All 23 pitch files decode as valid UTF-8, contain no U+FFFD, and each page has ~2,500 Arabic letters; the inspector's Windows shell printed UTF-8 as cp1252.
+  - PITCH-002 (medium) replacement characters / `???????` in English text. **Rejected**, same cause: the title contains a real `·` and the toggle button reads `العربية`.
+- No pitch file changed. Round 2: fresh Codex session told to read files as UTF-8.
+
+## Code inspection, round 2: first attempt failed (operational, not a verdict)
+- Fresh Codex session started 2026-12-07 17:36Z; the network dropped (DNS "No such host is known", os error 11001) and Codex waited to reconnect for ~7.3 h, ignoring the 1200 s timeout. Runner status: failed, no response. Not counted as an inspection.
+- Network confirmed back on 2026-12-08; round 2 re-run once as a fresh session with the same --feedback.
+
+## Code inspection, round 2 (retry, fresh Codex session, told to read UTF-8)
+- Runner result: D:/Users/admin/AppData/Local/Temp/claude/s/044848044162/scratchpad/inspect-pitches-2b/claudex-ll_q355p/result.json (gpt-6-luna, 70 s). Same "code changed" caveat (host log appends only).
+- No encoding findings this time. Verdict: REVISE, 1 finding.
+  - PITCH-003 (medium) Change Gym "Instagram as the main channel" not backed by its sources; claims not cited individually. **Partly accepted**: the Maps listing's website field is instagram.com/changecfgym (checked 2026-12-08), so the claim is reworded to that fact (EN + AR) and the Instagram URL added to meta.sources. Per-claim citations rejected: the approved plan requires sources per profile (`meta.sources`), not per claim.
+- Proof: pages rebuilt, `node --test` 24/24 (incl. source-link and freshness checks).
+- Inspection budget exhausted: this data fix is **not independently inspected**.
+
+## Code inspection, round 3 (extra, approved by the user on 2026-12-08)
+- Scope: the two fixes made after round 2 (OFFER-002 print warnings in styles.css; PITCH-003 Change Gym claim and source). Fresh Codex session, dispositions in --feedback, folder untouched during the run.
+- Runner result: D:/Users/admin/AppData/Local/Temp/claude/s/044848044162/scratchpad/inspect-pitches-3/claudex-pq5w1r_7/result.json (status completed, gpt-6-luna, 40 s).
+- Verdict: **APPROVED**, no findings. Inspector read the files as UTF-8; it did not run tests, open a browser or re-check the Maps listing (host-run evidence: `node --test` 24/24, print-fit 0.947 of A4, Maps website field = instagram.com/changecfgym on 2026-12-08).
+- All code changes are now covered by an independent inspection.

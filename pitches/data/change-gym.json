@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Change Gym",
+    "area": "Al Batoul Center, Ahmad Al-Arousi St",
+    "monthlyPrice": 45,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 6,
+    "H": 8,
+    "g": 0.08,
+    "r": 0.5,
+    "churn": 0.12
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 70,
+      "W": 6,
+      "S": 0,
+      "M": 45
+    },
+    {
+      "id": "core",
+      "P": 99,
+      "W": 8,
+      "S": 2,
+      "M": 45
+    },
+    {
+      "id": "vip",
+      "P": 180,
+      "W": 8,
+      "S": 10,
+      "M": 55
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "officeMobility",
+      "buddyPass"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "beginners",
+      "container": "challenge"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "I used to feel intimidated by gyms.",
+      "The coaches are experienced.",
+      "They help with nutrition, not just training.",
+      "I don't know where to start."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Change Gym runs no Meta ads. Nearby: Gold's Gym advertises a New Year discount and Magma targets holiday visitors with flexible passes. Nobody speaks to first-timers."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Walk into a gym without feeling lost or judged, and finally see their body change.",
+      "ar": "أن يدخل النادي دون أن يشعر بالضياع أو بأنه مراقَب، وأن يرى جسمه يتغيّر أخيراً."
+    },
+    "usp": {
+      "en": "Built for first-timers: a coach who knows your name, nutrition support, and 8 weeks with a group that started on the same day.",
+      "ar": "مصمم للمبتدئين: مدرب يعرفك بالاسم، ودعم في التغذية، و8 أسابيع مع مجموعة بدأت معك في اليوم نفسه."
+    },
+    "bigIdea": {
+      "en": "Your first gym, done right.",
+      "ar": "أول نادٍ لك، بالطريقة الصحيحة."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "first-timers",
+        "ar": "المبتدئين"
+      },
+      "need": {
+        "en": "are scared to walk in alone",
+        "ar": "يخافون الدخول وحدهم"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 4,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "أول مرة بتفوت جيم؟ بتشينج جيم أول حصة إلك لحالك مع المدرب.",
+        "test": true
+      },
+      {
+        "text": "خايف تحس حالك غريب بالجيم؟ هون الكل بلّش من الصفر، وإنت كمان.",
+        "test": true
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ المشكلة مش فيك، ما حدا كان يتابعك.",
+        "test": true
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "مش لازم تكون رياضي عشان تبلّش. لازم تبلّش عشان تصير رياضي.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ حصص الصبح بكير وبعد الدوام بعبدون.",
+        "test": false
+      },
+      {
+        "text": "المدربين بتشينج جيم بيعرفوك بالاسم من أول أسبوع.",
+        "test": false
+      },
+      {
+        "text": "الأكل نص الشغل. منساعدك بالتغذية مش بس بالتمرين.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "دفعة جديدة من المبتدئين بتبلّش مع بعض. ما رح تكون لحالك.",
+        "test": false
+      },
+      {
+        "text": "بمركز البتول بعبدون، في جيم بيستقبل المبتدئين صح.",
+        "test": false
+      },
+      {
+        "text": "أزمة السير بتاكل يومك؟ الحصة 45 دقيقة وقريبة من شغلك.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوف الفرق.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة، عشان المدرب يلحق على كل واحد.",
+        "test": false
+      },
+      {
+        "text": "كل سنة بتحكي السنة الجاي رح أبلّش؟ يلا هالمرة مع مجموعة بتستناك.",
+        "test": false
+      },
+      {
+        "text": "تعال مع صاحبك، التمرين مع حدا بتعرفه أسهل.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا عمرك ما فتت جيم، أو فتت وطلعت وإنت حاسس حالك غريب، هالبرنامج معمول إلك. 8 أسابيع بتشينج جيم، 3 حصص بالأسبوع، كل حصة 45 دقيقة. مدرب بيكتبلك خطتك، وبيساعدك بالأكل، وبتبلّش مع مجموعة مبتدئين متلك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: العضو بيحكي كيف كان يتردد يفوت الجيم. الثانية: هو مع المدرب بأول أسبوع. الثالثة: هلأ وهو بيتمرن لحاله وواثق. السؤال اللي بنسأله: شو كان مخوّفك قبل ما تبلّش، وشو اللي خلاك تكمّل؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "دفعة المبتدئين الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز حصتك الأولى المجانية مع المدرب، المقاعد محدودة."
+  },
+  "meta": {
+    "slug": "change-gym",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Change+Gym+Al+Batoul+Center+Abdoun/",
+      "https://www.instagram.com/changecfgym/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Change%20Gym%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.8,
+      "reviews": 90,
+      "url": "https://www.google.com/maps/search/Change+Gym+Al+Batoul+Center+Abdoun/"
+    },
+    "gapTag": "beginners",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": false,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Al Batoul Center, Ahmad Al-Arousi St",
+      "ar": "مركز البتول، شارع أحمد العروسي"
+    },
+    "angle": {
+      "en": "A First-Timer programme built on your best review: people who were intimidated and felt at home.",
+      "ar": "برنامج للمبتدئين مبني على أفضل مراجعاتكم: أشخاص كانوا يخافون النوادي وشعروا أنهم في بيتهم."
+    },
+    "found": {
+      "en": [
+        "Rated 4.8 from 90 reviews; reviewers single out experienced coaches and nutrition support.",
+        "One member wrote that they used to feel intimidated by gyms and felt welcome from day one.",
+        "Open until 9 PM; your Google Maps listing links to your Instagram (@changecfgym) instead of a website."
+      ],
+      "ar": [
+        "تقييم 4.8 من 90 مراجعة، والمراجعون يخصّون المدربين ذوي الخبرة والدعم الغذائي بالذكر.",
+        "كتب أحد الأعضاء أنه كان يشعر بالرهبة من النوادي، وأنه شعر بالترحيب منذ اليوم الأول.",
+        "مفتوح حتى الساعة 9 مساءً، وصفحتكم على خرائط Google تحيل إلى حسابكم على إنستغرام (@changecfgym) بدلاً من موقع إلكتروني."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Your strongest review theme, beginners who felt welcome, is exactly what this segment fears most. Make it the offer.",
+        "Coaching and nutrition are already your product; an 8-week programme prices them as a result instead of a monthly fee.",
+        "Early-morning and 18:00–20:00 slots fit office hours before your 9 PM close."
+      ],
+      "ar": [
+        "أقوى ما في مراجعاتكم، مبتدئون شعروا بالترحيب، هو بالضبط ما تخافه هذه الفئة. اجعلوه هو العرض.",
+        "التدريب والتغذية هما منتجكم أصلاً، والبرنامج يسعّرهما كنتيجة بدلاً من اشتراك شهري.",
+        "المواعيد الصباحية الباكرة ومن 18:00 إلى 20:00 تناسب الدوام قبل إغلاقكم الساعة 9."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices, film a 30-second coach introduction for first-timers, open 12 spots.",
+        "Weeks 3–10: run the cohort; a weekly WhatsApp check-in from the coach; InBody at start and end.",
+        "Weeks 11–13: share 3 member stories on Instagram, move finishers to monthly, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وتصوير تعريف بالمدرب مدته 30 ثانية للمبتدئين، وفتح 12 مقعداً.",
+        "الأسابيع 3–10: تشغيل الدفعة مع متابعة أسبوعية من المدرب عبر واتساب، وفحص InBody في البداية والنهاية.",
+        "الأسابيع 11–13: نشر 3 قصص أعضاء على إنستغرام، وتحويل الخريجين إلى اشتراك شهري، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What is your monthly price today, with and without nutrition coaching?",
+        "How many members can one coach handle at once?",
+        "What does a private session cost you in coach pay?"
+      ],
+      "ar": [
+        "كم سعر الاشتراك الشهري حالياً، مع المتابعة الغذائية وبدونها؟",
+        "كم عضواً يستطيع مدرب واحد متابعتهم في الوقت نفسه؟",
+        "كم تكلفكم الجلسة الخاصة من أجر المدرب؟"
+      ]
+    }
+  }
+}

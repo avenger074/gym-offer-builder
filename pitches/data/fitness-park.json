@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Fitness Park Gym",
+    "area": "Almehanya Towers, Wasfi At-Tall St",
+    "monthlyPrice": 45,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "both",
+    "slots": [
+      "early",
+      "lunch",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": true,
+      "minGroup": 5,
+      "discountPct": 0.12
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 6,
+    "H": 8,
+    "g": 0.08,
+    "r": 0.5,
+    "churn": 0.12
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 70,
+      "W": 6,
+      "S": 0,
+      "M": 45
+    },
+    {
+      "id": "core",
+      "P": 99,
+      "W": 8,
+      "S": 2,
+      "M": 45
+    },
+    {
+      "id": "vip",
+      "P": 175,
+      "W": 8,
+      "S": 10,
+      "M": 55
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "womenOnly",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "officeMobility",
+      "mealOutGuide",
+      "buddyPass"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "challenge"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "A very clean gym.",
+      "The coaches are great.",
+      "I have no time between work and traffic.",
+      "I'd join with colleagues from work."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Fitness Park's own ad (5 Dec) offers Black Friday discounts of up to 60% or free months. Gold's Gym and VEGA also push year-end discounts: a discount war. Nobody offers a programme for the offices around the gym."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Get fit without losing an evening to traffic, ideally with the people they already work with.",
+      "ar": "أن يستعيد لياقته دون أن يخسر مساءه في الزحمة، ويفضل مع زملائه في العمل."
+    },
+    "usp": {
+      "en": "A 45-minute lunch express in the building next to your office, and a team pack: 5 colleagues, 12% off each.",
+      "ar": "حصة سريعة 45 دقيقة وقت الغداء بجانب مكتبك، وباقة فريق: 5 زملاء وخصم 12٪ لكل واحد."
+    },
+    "bigIdea": {
+      "en": "Your lunch break is your gym.",
+      "ar": "استراحة الغداء هي ناديك."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "the offices on Wasfi At-Tall Street",
+        "ar": "موظفي شارع وصفي التل"
+      },
+      "need": {
+        "en": "can't lose an evening to traffic",
+        "ar": "لا يستطيعون خسارة المساء في الزحمة"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 3,
+    "ageMin": 23,
+    "ageMax": 40,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "استراحة الغدا؟ 45 دقيقة تمرين بمجمع المهنية وبترجع عمكتبك.",
+        "test": true
+      },
+      {
+        "text": "اشترك مع 4 من زملائك ووفّروا 12٪ كل واحد.",
+        "test": true
+      },
+      {
+        "text": "مكتبك بوصفي التل؟ الجيم تحت إيدك.",
+        "test": true
+      },
+      {
+        "text": "مش خصم وبيروح. برنامج 8 أسابيع بنتيجة.",
+        "test": false
+      },
+      {
+        "text": "دوامك بيخلص متأخر؟ الجيم فاتح لنص الليل.",
+        "test": false
+      },
+      {
+        "text": "حصص للسيدات بس، بنفس المبنى.",
+        "test": false
+      },
+      {
+        "text": "أزمة السير على وصفي التل؟ تمرّن قبل ما تطلع منها.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ مع زملائك ما رح تبطّل.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "تحدّي بين الأقسام بشركتك؟ مين بيلتزم أكتر 8 أسابيع.",
+        "test": false
+      },
+      {
+        "text": "جيم نضيف، وهاد أول إشي بتلاحظه.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوف الفرق.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة الجاي.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "من المكتب للياقة، بنفس الشارع.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا مكتبك بوصفي التل، الجيم أقرب مما بتتخيل. بفتنس بارك بمجمع المهنية في حصة سريعة 45 دقيقة وقت الغدا، وحصص الصبح بكير وبعد الدوام، والجيم فاتح لنص الليل. 8 أسابيع مع مدرب وخطة مكتوبة إلك."
+      },
+      {
+        "stage": "cold",
+        "format": "threeReasons",
+        "text": "3 أسباب تتمرن مع زملائك: بتوفّروا 12٪ كل واحد لما تكونوا 5. ما حدا بيبطّل لأنه الكل بيسأل عن الكل. والحصة وقت الغدا، يعني ما بتخسر مساك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لموظف حقيقي من مكتب قريب بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر. اللقطة الأولى: طالع من المكتب وقت الغدا. الثانية: بالحصة مع زملائه. الثالثة: راجع على مكتبه بنفس الساعة. السؤال اللي بنسأله: كيف قدرت تلحق تتمرن بنص الدوام؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّلوا كفريق من 5 قبل 3 كانون الثاني ووفّروا 12٪ كل واحد، وخذوا كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز حصة الغدا المجانية إلك ولزملائك."
+  },
+  "meta": {
+    "slug": "fitness-park",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Fitness+Park+Gym+Wasfi+At-Tall+Amman/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Fitness%20Park%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.6,
+      "reviews": 261,
+      "url": "https://www.google.com/maps/search/Fitness+Park+Gym+Wasfi+At-Tall+Amman/"
+    },
+    "gapTag": "office-towers",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": true,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Almehanya Towers, Wasfi At-Tall St",
+      "ar": "أبراج المهنية، شارع وصفي التل"
+    },
+    "angle": {
+      "en": "A corporate pack and lunch express sessions for the offices around you.",
+      "ar": "باقة شركات وجلسات غداء سريعة للمكاتب المحيطة بكم."
+    },
+    "found": {
+      "en": [
+        "Rated 4.6 from 261 reviews; reviewers highlight cleanliness and name coaches Anas and Sana.",
+        "Ladies-only classes and a mixed gym, open until midnight.",
+        "Located inside the Almehanya Towers complex on Wasfi At-Tall Street."
+      ],
+      "ar": [
+        "تقييم 4.6 من 261 مراجعة، والمراجعون يبرزون النظافة ويذكرون المدربين أنس وسناء بالاسم.",
+        "حصص للسيدات فقط ونادٍ مختلط، مفتوح حتى منتصف الليل.",
+        "يقع داخل مجمع أبراج المهنية على شارع وصفي التل."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "The offices along Wasfi At-Tall Street are the ideal audience: a corporate pack with a 45-minute lunch express slot.",
+        "Ladies-only classes reach women professionals who will not join a mixed gym.",
+        "Opening until midnight covers people who work late."
+      ],
+      "ar": [
+        "المكاتب على امتداد شارع وصفي التل هي الجمهور المثالي: باقة شركات مع جلسة غداء سريعة مدتها 45 دقيقة.",
+        "حصص السيدات فقط تصل إلى الموظفات اللواتي لا ينضممن إلى نادٍ مختلط.",
+        "الدوام حتى منتصف الليل يغطي من يعمل لساعات متأخرة."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices, list 20 offices within a 5-minute walk, prepare a one-page corporate offer.",
+        "Weeks 3–10: run a mixed cohort and a ladies cohort; lunch express 3 times a week.",
+        "Weeks 11–13: present team results to the HR contacts, sign 2 corporate packs, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وحصر 20 مكتباً على بعد 5 دقائق مشياً، وتجهيز عرض شركات من صفحة واحدة.",
+        "الأسابيع 3–10: تشغيل دفعة مختلطة ودفعة للسيدات، مع جلسة غداء سريعة 3 مرات أسبوعياً.",
+        "الأسابيع 11–13: عرض نتائج الفرق على مسؤولي الموارد البشرية، وتوقيع باقتي شركات، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "How many companies or offices are in the towers and nearby?",
+        "What is your monthly price for ladies and for mixed?",
+        "Could a coach run a 13:00 session on weekdays?"
+      ],
+      "ar": [
+        "كم شركة أو مكتباً في الأبراج وما حولها؟",
+        "كم سعر الاشتراك الشهري للسيدات وللمختلط؟",
+        "هل يمكن لمدرب تقديم جلسة الساعة 13:00 في أيام الدوام؟"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gym Offer Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1 data-i18n="appTitle"></h1>
+      <p data-i18n="appSub"></p>
+    </div>
+    <div class="toolbar">
+      <label class="inline"><span data-i18n="profile"></span>
+        <select id="profileSelect"></select>
+      </label>
+      <button type="button" id="btnNew" data-i18n="newProfile"></button>
+      <button type="button" id="btnDelete" data-i18n="deleteProfile"></button>
+      <button type="button" id="btnExample" data-i18n="loadExample"></button>
+      <button type="button" id="btnExport" data-i18n="exportJson"></button>
+      <button type="button" id="btnImport" data-i18n="importJson"></button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button type="button" id="btnPrint" data-i18n="print"></button>
+      <button type="button" id="btnLang" class="lang" data-i18n="langToggle"></button>
+    </div>
+  </header>
+  <p id="globalMsg" class="global-msg" role="alert" hidden></p>
+
+  <nav class="steps" id="stepNav">
+    <button type="button" data-step="gym" data-i18n="step_gym"></button>
+    <button type="button" data-step="econ" data-i18n="step_econ"></button>
+    <button type="button" data-step="avatar" data-i18n="step_avatar"></button>
+    <button type="button" data-step="offer" data-i18n="step_offer"></button>
+    <button type="button" data-step="campaign" data-i18n="step_campaign"></button>
+    <button type="button" data-step="output" data-i18n="step_output"></button>
+  </nav>
+
+  <main>
+    <!-- 1. GYM -->
+    <section class="step" id="step-gym">
+      <div class="grid">
+        <label><span data-i18n="gymName"></span><input type="text" data-path="profile.gymName"></label>
+        <label><span data-i18n="area"></span><input type="text" data-path="profile.area"></label>
+        <label><span data-i18n="monthlyPrice"></span><input type="number" step="0.5" min="0" data-path="profile.monthlyPrice" data-type="number"></label>
+        <label><span data-i18n="capacityUse"></span><input type="number" step="1" min="0" max="100" data-path="profile.capacityUse" data-type="percent"></label>
+      </div>
+      <h2 data-i18n="logistics"></h2>
+      <div class="grid">
+        <label class="check"><input type="checkbox" data-path="logistics.cliq" data-type="bool"><span data-i18n="cliq"></span></label>
+        <label><span data-i18n="installments"></span>
+          <select data-path="logistics.installments" data-type="int">
+            <option value="0" data-i18n="noInstallments"></option><option value="2">2</option><option value="3">3</option>
+          </select></label>
+        <label><span data-i18n="sessions"></span><select data-path="logistics.sessions" id="sessionsSelect"></select></label>
+        <label class="check"><input type="checkbox" data-path="logistics.ramadan" data-type="bool"><span data-i18n="ramadan"></span></label>
+      </div>
+      <fieldset><legend data-i18n="slots"></legend><div class="checklist" data-list="logistics.slots" data-source="slots"></div></fieldset>
+      <fieldset><legend data-i18n="corporate"></legend>
+        <div class="grid">
+          <label class="check"><input type="checkbox" data-path="logistics.corporate.enabled" data-type="bool"><span data-i18n="corporate"></span></label>
+          <label><span data-i18n="minGroup"></span><input type="number" min="2" step="1" data-path="logistics.corporate.minGroup" data-type="number"></label>
+          <label><span data-i18n="corpDiscount"></span><input type="number" min="0" max="100" step="1" data-path="logistics.corporate.discountPct" data-type="percent"></label>
+        </div>
+      </fieldset>
+      <div class="step-nav"><span></span><button type="button" data-go="econ" data-i18n="next"></button></div>
+    </section>
+
+    <!-- 2. ECONOMICS -->
+    <section class="step" id="step-econ">
+      <h2 data-i18n="gymEcon"></h2>
+      <div class="grid">
+        <label><span data-i18n="f_C"></span><input type="number" step="0.5" data-path="gym.C" data-type="number" data-field="C"></label>
+        <label><span data-i18n="f_H"></span><input type="number" step="0.5" data-path="gym.H" data-type="number" data-field="H"></label>
+        <label><span data-i18n="f_f"></span><input type="number" step="0.1" data-path="gym.f" data-type="percent" data-field="f"></label>
+        <label><span data-i18n="f_g"></span><input type="number" step="1" data-path="gym.g" data-type="percent" data-field="g"></label>
+        <label><span data-i18n="f_S_free"></span><input type="number" step="1" data-path="gym.S_free" data-type="number" data-field="S_free"></label>
+        <label><span data-i18n="f_r"></span><input type="number" step="1" data-path="gym.r" data-type="percent" data-field="r"></label>
+        <label><span data-i18n="f_churn"></span><input type="number" step="1" data-path="gym.churn" data-type="percent" data-field="churn"></label>
+        <label><span data-i18n="f_minMarginPct"></span><input type="number" step="1" data-path="gym.minMarginPct" data-type="percent" data-field="minMarginPct"></label>
+        <label><span data-i18n="f_targetRatio"></span><input type="number" step="0.5" data-path="gym.targetRatio" data-type="number" data-field="targetRatio"></label>
+      </div>
+      <p class="hint"><span data-i18n="remedyNote"></span> <strong id="remedyNote"></strong></p>
+      <h2 data-i18n="tiers"></h2>
+      <div class="table-wrap"><table class="tiers-edit" id="tiersEdit"></table></div>
+      <div class="step-nav"><button type="button" data-go="gym" data-i18n="back"></button><button type="button" data-go="avatar" data-i18n="next"></button></div>
+    </section>
+
+    <!-- 3. RESEARCH (customer + competitors) -->
+    <section class="step" id="step-avatar">
+      <fieldset><legend data-i18n="goal"></legend>
+        <label class="check"><input type="radio" name="goal" value="fatLoss" data-path="avatar.goal"><span data-i18n="goal_fatLoss"></span></label>
+        <label class="check"><input type="radio" name="goal" value="physique" data-path="avatar.goal"><span data-i18n="goal_physique"></span></label>
+      </fieldset>
+      <fieldset><legend data-i18n="objections"></legend>
+        <p class="hint" data-i18n="objectionsHint"></p>
+        <div class="checklist" data-list="avatar.objections" data-source="objections"></div>
+      </fieldset>
+      <fieldset><legend data-i18n="customerWords"></legend>
+        <p class="hint" data-i18n="customerWordsHint"></p>
+        <textarea rows="5" class="wide" data-path="research.customerWords" data-type="lines"></textarea>
+      </fieldset>
+      <fieldset><legend data-i18n="competitorAds"></legend>
+        <div class="grid">
+          <label><span data-i18n="adsDate"></span><input type="date" data-path="research.competitorAds.date"></label>
+        </div>
+        <label class="stack-label"><span data-i18n="adsNotes"></span><textarea rows="3" class="wide" data-path="research.competitorAds.notes"></textarea></label>
+      </fieldset>
+      <div class="step-nav"><button type="button" data-go="econ" data-i18n="back"></button><button type="button" data-go="offer" data-i18n="next"></button></div>
+    </section>
+
+    <!-- 4. OFFER -->
+    <section class="step" id="step-offer">
+      <fieldset><legend data-i18n="valueEq"></legend>
+        <div class="sliders">
+          <label><span data-i18n="v_dream"></span><input type="range" min="1" max="10" step="1" data-path="value.dream" data-type="int"><output data-for="value.dream"></output></label>
+          <label><span data-i18n="v_likelihood"></span><input type="range" min="1" max="10" step="1" data-path="value.likelihood" data-type="int"><output data-for="value.likelihood"></output></label>
+          <label><span data-i18n="v_timeDelay"></span><input type="range" min="1" max="10" step="1" data-path="value.timeDelay" data-type="int"><output data-for="value.timeDelay"></output></label>
+          <label><span data-i18n="v_effort"></span><input type="range" min="1" max="10" step="1" data-path="value.effort" data-type="int"><output data-for="value.effort"></output></label>
+        </div>
+      </fieldset>
+      <fieldset><legend data-i18n="deliverables"></legend><div class="checklist" data-list="offer.deliverables" data-source="deliverables"></div></fieldset>
+      <fieldset><legend data-i18n="bonuses"></legend><p class="hint" data-i18n="bonusesHint"></p><div class="checklist" data-list="offer.bonuses" data-source="bonuses"></div></fieldset>
+      <fieldset><legend data-i18n="guarantee"></legend>
+        <div class="grid">
+          <label><span data-i18n="riskTolerance"></span>
+            <select data-path="offer.riskTolerance" id="riskSelect"></select></label>
+          <label><span data-i18n="guarantee"></span><select data-path="offer.guaranteeId" id="guaranteeSelect"></select></label>
+        </div>
+        <p class="hint"><span data-i18n="recommended"></span>: <strong id="recommendedGuarantee"></strong></p>
+      </fieldset>
+      <fieldset><legend data-i18n="scarcity"></legend>
+        <div class="grid">
+          <label><span data-i18n="spots"></span><input type="number" min="1" step="1" data-path="offer.scarcity.spots" data-type="number"></label>
+          <label><span data-i18n="cohortStart"></span><input type="date" data-path="offer.scarcity.cohortStart"></label>
+          <label><span data-i18n="bonusDeadline"></span><input type="date" data-path="offer.scarcity.bonusDeadline"></label>
+        </div>
+      </fieldset>
+      <fieldset><legend data-i18n="naming"></legend>
+        <div class="grid">
+          <label><span data-i18n="n_magnet"></span><select data-path="offer.naming.magnet" data-naming="magnet"></select></label>
+          <label><span data-i18n="n_avatar"></span><select data-path="offer.naming.avatar" data-naming="avatar"></select></label>
+          <label><span data-i18n="n_container"></span><select data-path="offer.naming.container" data-naming="container"></select></label>
+        </div>
+      </fieldset>
+      <div class="step-nav"><button type="button" data-go="avatar" data-i18n="back"></button><button type="button" data-go="campaign" data-i18n="next"></button></div>
+    </section>
+
+    <!-- 5. CAMPAIGN (advertising-fundamentals: thinking first, then execution) -->
+    <section class="step" id="step-campaign">
+      <fieldset><legend data-i18n="thinking"></legend>
+        <div class="bi-grid" id="thinkingEdit"></div>
+      </fieldset>
+      <fieldset><legend data-i18n="strategy"></legend>
+        <div class="grid">
+          <label><span data-i18n="firstStep"></span><select data-path="ads.firstStep" id="firstStepSelect"></select></label>
+          <label><span data-i18n="radiusKm"></span><input type="number" min="1" max="30" step="1" data-path="ads.radiusKm" data-type="int"></label>
+          <label><span data-i18n="ageMin"></span><input type="number" min="18" max="65" step="1" data-path="ads.ageMin" data-type="int"></label>
+          <label><span data-i18n="ageMax"></span><input type="number" min="18" max="65" step="1" data-path="ads.ageMax" data-type="int"></label>
+          <label><span data-i18n="leadToMember"></span><input type="number" min="1" max="100" step="1" data-path="ads.leadToMember" data-type="percent"></label>
+        </div>
+        <p class="hint" data-i18n="splitTitle"></p>
+        <div class="grid">
+          <label><span data-i18n="split_cold"></span><input type="number" min="0" max="100" step="1" data-path="ads.split.cold" data-type="int"></label>
+          <label><span data-i18n="split_warm"></span><input type="number" min="0" max="100" step="1" data-path="ads.split.warm" data-type="int"></label>
+          <label><span data-i18n="split_hot"></span><input type="number" min="0" max="100" step="1" data-path="ads.split.hot" data-type="int"></label>
+        </div>
+        <fieldset><legend data-i18n="platforms"></legend><div class="checklist" data-list="ads.platforms" data-source="platforms" id="platformsList"></div></fieldset>
+      </fieldset>
+      <fieldset><legend data-i18n="copy"></legend>
+        <h3 class="sub" data-i18n="hooks"></h3>
+        <p class="hint" data-i18n="hooksHint"></p>
+        <button type="button" id="btnLoadHooks" data-i18n="loadHooks"></button>
+        <ol class="hooks-edit" id="hooksEdit"></ol>
+        <h3 class="sub" data-i18n="bodies"></h3>
+        <div id="bodiesEdit"></div>
+        <button type="button" id="btnAddBody" data-i18n="addBody"></button>
+        <label class="stack-label"><span data-i18n="cta"></span><input type="text" class="wide" dir="rtl" lang="ar" data-path="ads.cta"></label>
+      </fieldset>
+      <fieldset><legend data-i18n="measurement"></legend>
+        <div id="campaignTargets"></div>
+      </fieldset>
+      <div class="step-nav"><button type="button" data-go="offer" data-i18n="back"></button><button type="button" data-go="output" data-i18n="next"></button></div>
+    </section>
+
+    <!-- 6. OUTPUT: page 1 client handout, page 2 consultant campaign brief -->
+    <section class="step" id="step-output">
+      <ul class="warnings" id="warnings"></ul>
+      <article id="handout" class="handout"></article>
+      <article id="brief" class="handout brief"></article>
+    </section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

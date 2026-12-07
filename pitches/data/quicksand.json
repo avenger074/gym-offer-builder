@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "QuickSand Gym",
+    "area": "Abdoun, Prince Hashim St",
+    "monthlyPrice": 110,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 3,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": true,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 12,
+    "H": 15,
+    "g": 0.06,
+    "r": 0.55,
+    "churn": 0.1
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 165,
+      "W": 6,
+      "S": 0,
+      "M": 110
+    },
+    {
+      "id": "core",
+      "P": 240,
+      "W": 8,
+      "S": 2,
+      "M": 110
+    },
+    {
+      "id": "vip",
+      "P": 440,
+      "W": 8,
+      "S": 12,
+      "M": 130
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "physique",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 4
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment"
+    ],
+    "bonuses": [
+      "officeMobility",
+      "buddyPass",
+      "inbodyExtra"
+    ],
+    "riskTolerance": "medium",
+    "guaranteeId": "conditionalRefund",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "beginners",
+      "container": "programme"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "It gets crowded at peak times.",
+      "A real community.",
+      "CrossFit looks scary for a beginner.",
+      "I don't know where to start."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "QuickSand's 3 active creatives (1–3 Dec) all speak to members: a bowling night, an Advent attendance-prize calendar and a community season video. Magma targets holiday visitors and Gold's Gym Abdoun pushes a New Year discount. Nobody offers beginners a safe way into CrossFit."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Get strong and fit in a real community, without the fear of being the beginner in the room.",
+      "ar": "أن يصبح قوياً ولائقاً ضمن مجتمع حقيقي، دون الخوف من أن يكون المبتدئ الوحيد."
+    },
+    "usp": {
+      "en": "A coached 8-week Foundations cohort at 06:00, before the crowd, built to take beginners safely into Jordan's first CrossFit affiliate.",
+      "ar": "دفعة تأسيس مدرّبة لمدة 8 أسابيع الساعة 6 صباحاً قبل الزحمة، مصممة لتُدخل المبتدئين بأمان إلى أول نادي كروسفت معتمد في الأردن."
+    },
+    "bigIdea": {
+      "en": "Foundations first.",
+      "ar": "الأساس أولاً."
+    },
+    "positioning": {
+      "category": {
+        "en": "CrossFit gym",
+        "ar": "نادي الكروسفت"
+      },
+      "who": {
+        "en": "beginners",
+        "ar": "المبتدئين"
+      },
+      "need": {
+        "en": "want strength without the fear",
+        "ar": "يريدون القوة دون خوف"
+      }
+    },
+    "firstStep": "freeInbody",
+    "radiusKm": 4,
+    "ageMin": 25,
+    "ageMax": 40,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "الكروسفت بيخوّفك؟ 8 أسابيع تأسيس قبل ما تفوت مع الكل.",
+        "test": true
+      },
+      {
+        "text": "الساعة 6 الصبح، قبل الزحمة، مجموعة مبتدئين ومدرب إلكم لحالكم.",
+        "test": true
+      },
+      {
+        "text": "أول كروسفت بالأردن، وهلأ في دفعة للمبتدئين.",
+        "test": true
+      },
+      {
+        "text": "مش لازم تكون رياضي عشان تبلّش. لازم تبلّش عشان تصير رياضي.",
+        "test": false
+      },
+      {
+        "text": "بتبدأ يومك قبل الدوام بقوة، وبتروح عالشغل وإنت مخلّص.",
+        "test": false
+      },
+      {
+        "text": "الجيم زحمة بالمسا؟ الصبح بكير إلك.",
+        "test": false
+      },
+      {
+        "text": "منعلمك الحركات صح من الأول، عشان تتمرن بأمان.",
+        "test": false
+      },
+      {
+        "text": "بيلاتس، جوجيتسو، ساونا، وكروسفت. بس أول إشي الأساس.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ خلّص تمرينك قبل الدوام.",
+        "test": false
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ مجموعة الصبح بتستناك كل يوم.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح حركتك وإنت بتقوى.",
+        "test": false
+      },
+      {
+        "text": "بدك عضل مش بس وزن أقل؟ البرنامج مبني على هالشي.",
+        "test": false
+      },
+      {
+        "text": "تحدّي لفريق شغلك بعبدون؟ 8 أسابيع مين بيلتزم أكتر.",
+        "test": false
+      },
+      {
+        "text": "منقيسك على InBody كل أسبوعين عشان تشوف الفرق بعينك.",
+        "test": false
+      },
+      {
+        "text": "مجتمع حقيقي، مش بس اشتراك.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بدفعة التأسيس.",
+        "test": false
+      },
+      {
+        "text": "تعال مع صاحبك، التمرين مع حدا بتعرفه أسهل.",
+        "test": false
+      },
+      {
+        "text": "الأساس أولاً، والباقي بيجي.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا شفت فيديوهات كروسفت وقلت هاد مش إلي، هالبرنامج إلك. بكويك ساند بعبدون عملنا دفعة تأسيس 8 أسابيع، الساعة 6 الصبح قبل الزحمة. مجموعة مبتدئين بس، ومدرب بيعلمك كل حركة صح من الأول، وبتخلّص تمرينك قبل ما يبلّش دوامك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: أول حصة تأسيس إله الصبح بكير. الثانية: المدرب بيصحح حركته. الثالثة: بعد ثمانية أسابيع وهو بيتمرن مع مجموعة الكروسفت العادية. السؤال اللي بنسأله: شو كان مخوّفك من الكروسفت، وكيف صار؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "دفعة التأسيس الجاي بتبلّش 10 كانون الثاني، الساعة 6 الصبح، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
+      }
+    ],
+    "cta": "احجز فحص InBody المجاني وحصة تعريفية الصبح بكير."
+  },
+  "meta": {
+    "slug": "quicksand",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/QuickSand+Gym+Abdoun+Amman/",
+      "https://www.myquicksand.com/membership-packages",
+      "https://wowjordan.com/en/listing/quicksand-gym/",
+      "https://www.jordannews.jo/Section-122/Health/5-ways-to-stay-active-in-Amman-this-summer-4279",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22QuickSand%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.6,
+      "reviews": 418,
+      "url": "https://www.google.com/maps/search/QuickSand+Gym+Abdoun+Amman/"
+    },
+    "gapTag": "peak-crowding",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": true,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Abdoun, Prince Hashim St",
+      "ar": "عبدون، شارع الأمير هاشم"
+    },
+    "angle": {
+      "en": "An early-morning Foundations cohort that grows revenue without adding to the evening crowd.",
+      "ar": "دفعة «الأساسيات» الصباحية: إيراد إضافي دون زيادة الازدحام المسائي."
+    },
+    "found": {
+      "en": [
+        "Rated 4.6 on Google Maps from 418 reviews, one of the most-reviewed independent gyms in Abdoun.",
+        "A recent review mentions crowding; your reply says the gym has grown rapidly and new equipment has been bought.",
+        "Your website lists corporate, family and personal-training packages, but no published prices or trial.",
+        "Known as Jordan's first CrossFit affiliate, with pilates, jiu-jitsu and a sauna."
+      ],
+      "ar": [
+        "تقييم 4.6 على خرائط Google من 418 مراجعة، من أكثر النوادي المستقلة مراجعةً في عبدون.",
+        "مراجعة حديثة تذكر الازدحام، وردّكم يوضح أن النادي نما بسرعة وأنكم اشتريتم معدات جديدة.",
+        "موقعكم يعرض باقات للشركات والعائلات والتدريب الخاص، لكن دون أسعار منشورة أو تجربة مجانية.",
+        "معروف بأنه أول نادٍ معتمد من CrossFit في الأردن، مع البيلاتس والجوجيتسو والساونا."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Fill the quiet 06:00–08:00 hours with a cohort instead of adding to peak-time crowding.",
+        "CrossFit intimidates beginners. A coached 8-week Foundations on-ramp turns that fear into the selling point.",
+        "Your corporate packages already exist: package them as a team challenge for Abdoun offices."
+      ],
+      "ar": [
+        "املأ الساعات الهادئة بين 06:00 و08:00 بدفعة جديدة بدلاً من زيادة ازدحام أوقات الذروة.",
+        "الـ CrossFit يُخيف المبتدئين. برنامج «أساسيات» مدته 8 أسابيع مع مدرب يحوّل هذا الخوف إلى نقطة بيع.",
+        "باقات الشركات موجودة لديكم أصلاً: قدّموها كتحدٍّ جماعي لمكاتب عبدون."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices and coach costs, assign one head coach to a 06:00 cohort, open a 12-spot waitlist.",
+        "Weeks 3–10: run the first cohort with InBody scans at the start and end; collect 3 video testimonials.",
+        "Weeks 11–13: move finishers to membership, open cohort 2 and offer the team pack to 5 nearby offices."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار وتكلفة المدربين، وتكليف مدرب رئيسي بدفعة الساعة 06:00، وفتح قائمة انتظار من 12 مقعداً.",
+        "الأسابيع 3–10: تشغيل الدفعة الأولى مع فحص InBody في البداية والنهاية، وجمع 3 شهادات مصورة.",
+        "الأسابيع 11–13: تحويل الخريجين إلى عضوية شهرية، وفتح الدفعة الثانية، وعرض باقة الفرق على 5 مكاتب قريبة."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What are your current monthly and 3-month membership prices?",
+        "What do you pay a coach per session or per hour?",
+        "How many coaches could run a 06:00 class?",
+        "Roughly what share of members leave each month after their first 3 months?"
+      ],
+      "ar": [
+        "ما أسعار الاشتراك الشهري واشتراك الثلاثة أشهر حالياً؟",
+        "كم تدفعون للمدرب عن الجلسة أو الساعة؟",
+        "كم مدرباً يمكنه تقديم حصة الساعة 06:00؟",
+        "تقريباً، ما نسبة الأعضاء الذين يغادرون شهرياً بعد أول 3 أشهر؟"
+      ]
+    }
+  }
+}

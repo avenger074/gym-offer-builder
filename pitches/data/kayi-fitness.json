@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Kayi fitness",
+    "area": "Sweifieh, Paris St (mixed) and Jo-Park (ladies)",
+    "monthlyPrice": 45,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "both",
+    "slots": [
+      "early",
+      "afterWork",
+      "late"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 6,
+    "H": 8,
+    "g": 0.08,
+    "r": 0.5,
+    "churn": 0.12
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 70,
+      "W": 6,
+      "S": 0,
+      "M": 45
+    },
+    {
+      "id": "core",
+      "P": 99,
+      "W": 8,
+      "S": 2,
+      "M": 45
+    },
+    {
+      "id": "vip",
+      "P": 175,
+      "W": 8,
+      "S": 10,
+      "M": 55
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "womenOnly",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "buddyPass",
+      "ramadanPlan"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "womenPros",
+      "container": "challenge"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "The coaches are helpful.",
+      "Modern equipment.",
+      "The reception team is welcoming.",
+      "I want a women-only place to train."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Kayi's own ads (6 Dec) show the ladies-only branch and the equipment ('everything is here'). Chains push New Year and year-end discounts. No ad offers a programme, a start date or a guarantee for beginners."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Train where they feel comfortable, women with women, at any hour that fits their day.",
+      "ar": "أن تتمرن حيث تشعر بالراحة، النساء مع النساء، في أي ساعة تناسب يومها."
+    },
+    "usp": {
+      "en": "One 8-week programme on two tracks: a ladies-only branch in Jo-Park, and a mixed branch on Paris Street open 24 hours.",
+      "ar": "برنامج واحد لمدة 8 أسابيع بمسارين: فرع للسيدات فقط في جو بارك، وفرع مختلط في شارع باريس مفتوح 24 ساعة."
+    },
+    "bigIdea": {
+      "en": "Your track, your hours.",
+      "ar": "مسارك، وساعاتك."
+    },
+    "positioning": {
+      "category": {
+        "en": "gym",
+        "ar": "النادي"
+      },
+      "who": {
+        "en": "women professionals in Sweifieh",
+        "ar": "الموظفات في الصويفية"
+      },
+      "need": {
+        "en": "want to train in comfort",
+        "ar": "يردن التمرين براحة"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 4,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "tiktok"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "بدك تتمرني براحتك؟ فرع كايي بالجو بارك للسيدات بس.",
+        "test": true
+      },
+      {
+        "text": "دوامك ما إله وقت ثابت؟ فرع شارع باريس فاتح 24 ساعة.",
+        "test": true
+      },
+      {
+        "text": "أول مرة بتفوتي جيم؟ أول حصة إلك لحالك، ومنمشي معك خطوة خطوة.",
+        "test": true
+      },
+      {
+        "text": "8 أسابيع، مسارين: للسيدات بالجو بارك، ومختلط بشارع باريس.",
+        "test": false
+      },
+      {
+        "text": "فرع للبنات بس. تمرّني وإنتِ مرتاحة.",
+        "test": false
+      },
+      {
+        "text": "شغلك بيخلص متأخر؟ تعالي الساعة 11 بالليل على فرع شارع باريس، فاتح.",
+        "test": false
+      },
+      {
+        "text": "مش بس أجهزة. خطة مكتوبة إلك ومتابعة كل أسبوع.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "بالصويفية، جيم بيعرف إنه وقتك مش دايماً بإيدك.",
+        "test": false
+      },
+      {
+        "text": "اشتركتي قبل وبطّلتي بعد 3 أسابيع؟ هالمرة في مجموعة بتستناكي.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلبي من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "غداكِ كل يوم من برّا عشان الشغل؟ منعطيكِ دليل شو تطلبي من 30 مطعم بعمّان.",
+        "test": false
+      },
+      {
+        "text": "رمضان جاي؟ عنا خطة تمرين وأكل لرمضان كمان.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّحي قعدتك وإنتِ بتتمرني.",
+        "test": false
+      },
+      {
+        "text": "بتفوتي الجيم وبتضلّك تلفّي بين الأجهزة؟ هون في خطة مكتوبة إلك إنتِ.",
+        "test": false
+      },
+      {
+        "text": "بتتمرني وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوفي الفرق.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمتي بالحصص وما شفتي تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة الجاي. لما تتعبّى، بتتسكّر.",
+        "test": false
+      },
+      {
+        "text": "تعالي مع صاحبتك، التمرين مع حدا بتعرفيه أسهل.",
+        "test": false
+      },
+      {
+        "text": "عضلاتك بكل مكان، بس النتيجة بدها خطة.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا بدك تبلّشي رياضة بس الجيم المختلط مش مريح إلك، فرع كايي بالجو بارك للسيدات بس. 8 أسابيع، 3 حصص بالأسبوع، كل حصة 45 دقيقة، وخطة مكتوبة إلك ومتابعة كل أسبوع. وإذا وقتك مش ثابت، فرع شارع باريس فاتح 24 ساعة."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضوة حقيقية بموافقتها المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ، وبدون تصوير وجهها إذا ما بدها. أول جملة هي اللحظة اللي حسّت فيها إنه الإشي تغيّر. اللقطة الأولى: طالعة من الدوام. الثانية: بالحصة بفرع السيدات. الثالثة: هلأ وهي واثقة بحركتها. السؤال اللي بنسأله: شو اللي خلاكِ ترتاحي هون وتكمّلي؟ ما منعدّل على كلامها وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّلي قبل 3 كانون الثاني وخذي كل الهدايا ببلاش، ومنها خطة رمضان. وإذا التزمتي بالحصص وما شفتي تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجزي حصتك الأولى المجانية بفرع السيدات."
+  },
+  "meta": {
+    "slug": "kayi-fitness",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Kayi+fitness+gym+mixed+Paris+St+Amman/",
+      "https://www.google.com/maps/search/gym+Sweifieh+Amman/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Kayi%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.7,
+      "reviews": 81,
+      "url": "https://www.google.com/maps/search/Kayi+fitness+gym+mixed+Paris+St+Amman/"
+    },
+    "gapTag": "two-tracks",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": false,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Sweifieh: Paris St (mixed) and Jo-Park (ladies)",
+      "ar": "الصويفية: شارع باريس (مختلط) وجو بارك (سيدات)"
+    },
+    "angle": {
+      "en": "One programme, two tracks: women-only and mixed, with 24-hour access.",
+      "ar": "برنامج واحد بمسارين: للسيدات فقط ومختلط، مع إمكانية التمرين على مدار الساعة."
+    },
+    "found": {
+      "en": [
+        "Two branches: a mixed gym on Paris St (4.7 from 81 reviews, open 24 hours) and a ladies-only gym in Jo-Park (4.4 from 198 reviews).",
+        "Reviews praise helpful coaches, modern equipment and a welcoming reception team."
+      ],
+      "ar": [
+        "فرعان: نادٍ مختلط في شارع باريس (4.7 من 81 مراجعة، مفتوح 24 ساعة) ونادٍ للسيدات فقط في جو بارك (4.4 من 198 مراجعة).",
+        "المراجعات تمدح تعاون المدربين وحداثة المعدات وحسن استقبال الفريق."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Run one programme on two tracks: women professionals at the ladies branch, everyone else at the mixed branch.",
+        "24-hour access removes the \"no time\" objection entirely, so sell it.",
+        "Two branches double cohort capacity with one marketing effort."
+      ],
+      "ar": [
+        "شغّلوا برنامجاً واحداً بمسارين: الموظفات في فرع السيدات، والباقون في الفرع المختلط.",
+        "التمرين على مدار الساعة يُسقط اعتراض «ما عندي وقت» تماماً، فاجعلوه نقطة بيع.",
+        "فرعان يضاعفان عدد مقاعد الدفعة بجهد تسويقي واحد."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices for both branches, name one lead coach per track, open 12 spots per branch.",
+        "Weeks 3–10: run both cohorts in parallel with the same check-ins and InBody scans.",
+        "Weeks 11–13: compare results between tracks, convert finishers, open cohort 2 in the stronger branch first."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار في الفرعين، وتسمية مدرب رئيسي لكل مسار، وفتح 12 مقعداً في كل فرع.",
+        "الأسابيع 3–10: تشغيل الدفعتين بالتوازي بنفس المتابعة وفحوص InBody.",
+        "الأسابيع 11–13: مقارنة النتائج بين المسارين، وتحويل الخريجين، وفتح الدفعة الثانية في الفرع الأقوى أولاً."
+      ]
+    },
+    "questions": {
+      "en": [
+        "Are prices the same at both branches?",
+        "Do you have female coaches available for after-work hours?",
+        "How many members train between midnight and 6 AM at the mixed branch?"
+      ],
+      "ar": [
+        "هل الأسعار نفسها في الفرعين؟",
+        "هل لديكم مدرّبات متاحات بعد الدوام؟",
+        "كم عضواً يتمرن بين منتصف الليل والسادسة صباحاً في الفرع المختلط؟"
+      ]
+    }
+  }
+}

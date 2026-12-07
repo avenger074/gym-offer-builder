@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Core Fitness Studio",
+    "area": "Abdulkareem Mu'aath St, Dabouq",
+    "monthlyPrice": 55,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 6,
+    "H": 10,
+    "g": 0.06,
+    "r": 0.55,
+    "churn": 0.1
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 85,
+      "W": 6,
+      "S": 0,
+      "M": 55
+    },
+    {
+      "id": "core",
+      "P": 130,
+      "W": 8,
+      "S": 2,
+      "M": 55
+    },
+    {
+      "id": "vip",
+      "P": 230,
+      "W": 8,
+      "S": 10,
+      "M": 65
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "physique",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 8,
+    "timeDelay": 4,
+    "effort": 4
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment"
+    ],
+    "bonuses": [
+      "officeMobility",
+      "mealOutGuide"
+    ],
+    "riskTolerance": "medium",
+    "guaranteeId": "conditionalRefund",
+    "scarcity": {
+      "spots": 8,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "bootcamp"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "Workouts tailored to me.",
+      "They worked around my injury.",
+      "Groups are not overcrowded.",
+      "My back hurts from sitting all day."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Core Fitness Studio runs no Meta ads. Chains near Dabouq and Khalda (Gold's Gym, VEGA) advertise New Year and year-end discounts. None mentions desk pain, injuries or small groups."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Stop the back and neck pain from desk work and feel strong in their own body.",
+      "ar": "أن يتخلص من آلام الظهر والرقبة الناتجة عن المكتب ويشعر بالقوة في جسمه."
+    },
+    "usp": {
+      "en": "Desk-pain specialists: functional small-group training, injury-aware coaching, and your money back if you attend and don't progress.",
+      "ar": "متخصصون في آلام المكتب: تدريب وظيفي في مجموعات صغيرة، وتدريب يراعي الإصابات، واسترداد المبلغ إذا التزمت ولم تتقدّم."
+    },
+    "bigIdea": {
+      "en": "Undo the desk.",
+      "ar": "امحُ أثر المكتب."
+    },
+    "positioning": {
+      "category": {
+        "en": "studio",
+        "ar": "الاستوديو"
+      },
+      "who": {
+        "en": "desk workers",
+        "ar": "الموظفين"
+      },
+      "need": {
+        "en": "are tired of back pain",
+        "ar": "تعبوا من وجع الظهر"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 6,
+    "ageMin": 25,
+    "ageMax": 38,
+    "split": {
+      "cold": 60,
+      "warm": 30,
+      "hot": 10
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "قعدة المكتب بتتعب الظهر. 8 أسابيع بكور فيتنس بتفرق.",
+        "test": true
+      },
+      {
+        "text": "اللابتوب بيشدّ الرقبة طول اليوم. في تمارين منشتغل عليها من أول أسبوع.",
+        "test": true
+      },
+      {
+        "text": "مجموعات صغيرة، 8 أشخاص بس، والمدرب شايف كل حركة.",
+        "test": true
+      },
+      {
+        "text": "بدك جسم أقوى بدون أجهزة ضخمة؟ تمرين وظيفي بوزن جسمك.",
+        "test": false
+      },
+      {
+        "text": "المدرب بيراعي أي إصابة قديمة، وبيبني تمرينك حواليها مش عليها.",
+        "test": false
+      },
+      {
+        "text": "8 ساعات قعدة باليوم؟ جسمك بيستاهل 45 دقيقة.",
+        "test": false
+      },
+      {
+        "text": "تقييم 5.0 من 43 مراجعة على خرائط جوجل. تعال شوف ليش.",
+        "test": false
+      },
+      {
+        "text": "بدابوق، استوديو بيعرف شو بيعمل المكتب بجسمك.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون ما في أجهزة تضيع بينها.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ بالمجموعة الصغيرة غيابك بيبيّن.",
+        "test": false
+      },
+      {
+        "text": "التمرين لحاله ما بيكفي. معه خطة أكل على قدّك.",
+        "test": false
+      },
+      {
+        "text": "مش لازم تكون رياضي عشان تبلّش. لازم تبلّش عشان تصير رياضي.",
+        "test": false
+      },
+      {
+        "text": "قعدتك غلط من سنين؟ منصححها خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوف الفرق.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك.",
+        "test": false
+      },
+      {
+        "text": "8 مقاعد بس بالدفعة. لما تتعبّى، بتتسكّر.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "من الكرسي للقوة بـ 8 أسابيع.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "demo",
+        "text": "إذا بتقضي يومك على الكرسي، ظهرك ورقبتك بيدفعوا الثمن. بكور فيتنس منشتغل على هالشي بالزبط: تمرين وظيفي بوزن الجسم، بمجموعات صغيرة ما بتزيد عن 8، ومدرب بيراعي أي إصابة عندك. 8 أسابيع، 3 حصص بالأسبوع، ومعها خطة أكل على قدّك."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: العضو على مكتبه وهو ماسك رقبته. الثانية: بالحصة مع المجموعة الصغيرة والمدرب بيصحح حركته. الثالثة: هلأ وهو بيعمل الحركة اللي ما كان يقدر عليها. السؤال اللي بنسأله: شو اللي تغيّر بظهرك وبيومك؟ ما منعدّل على كلامه وما منوعد بعلاج أي إصابة."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و8 مقاعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
+      }
+    ],
+    "cta": "احجز حصتك الأولى المجانية، المقاعد 8 بس."
+  },
+  "meta": {
+    "slug": "core-fitness-studio",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Core+Fitness+Studio+abdulkareem+mu'aath+Amman/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Core%20Fitness%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 5,
+      "reviews": 43,
+      "url": "https://www.google.com/maps/search/Core+Fitness+Studio+abdulkareem+mu'aath+Amman/"
+    },
+    "gapTag": "desk-pain",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": false,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Abdulkareem Mu'aath St, Dabouq",
+      "ar": "شارع عبد الكريم معاذ، دابوق"
+    },
+    "angle": {
+      "en": "Fix desk back pain and build a stronger body in 8 weeks, in small coached groups.",
+      "ar": "تخلّص من وجع ظهر المكتب وابنِ جسماً أقوى خلال 8 أسابيع، ضمن مجموعات صغيرة مع مدرب."
+    },
+    "found": {
+      "en": [
+        "A perfect 5.0 rating from 43 reviews.",
+        "Reviewers praise tailored workouts, diet programmes, injury rehabilitation and group sessions that are not overcrowded.",
+        "Functional and bodyweight training without traditional machines; reviewers name Coach Rami Obeidat."
+      ],
+      "ar": [
+        "تقييم كامل 5.0 من 43 مراجعة.",
+        "المراجعون يمدحون التمارين المصممة لكل شخص، وبرامج التغذية، والتأهيل بعد الإصابات، وجلسات جماعية غير مزدحمة.",
+        "تدريب وظيفي وبوزن الجسم دون أجهزة تقليدية، والمراجعون يذكرون المدرب رامي عبيدات بالاسم."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "Back and neck pain from desk work is your specialty; lead with it.",
+        "Small groups already work for you; a fixed 8-week cohort fills them predictably.",
+        "A 5.0 rating is strong proof, so a results guarantee carries little risk."
+      ],
+      "ar": [
+        "وجع الظهر والرقبة من العمل المكتبي هو تخصصكم، فابدأوا به.",
+        "المجموعات الصغيرة ناجحة لديكم، والدفعة الثابتة لمدة 8 أسابيع تملؤها بشكل متوقع.",
+        "تقييم 5.0 دليل قوي، لذا فإن ضمان النتائج قليل المخاطرة."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices; add a posture and mobility check to the first assessment; open 8 spots.",
+        "Weeks 3–10: run the bootcamp with a pain score and strength test at weeks 0, 4 and 8.",
+        "Weeks 11–13: publish \"pain down, strength up\" results, move finishers to monthly, open the next cohort."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وإضافة فحص للوقفة والمرونة في التقييم الأول، وفتح 8 مقاعد.",
+        "الأسابيع 3–10: تشغيل المعسكر مع قياس لدرجة الألم واختبار قوة في الأسابيع 0 و4 و8.",
+        "الأسابيع 11–13: نشر نتائج «ألم أقل وقوة أكثر»، وتحويل الخريجين إلى اشتراك شهري، وفتح الدفعة التالية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "What is your monthly price for small-group training today?",
+        "How many people fit in one group session?",
+        "What do you pay a coach per private session?"
+      ],
+      "ar": [
+        "كم سعر الاشتراك الشهري للتدريب ضمن مجموعات صغيرة حالياً؟",
+        "كم شخصاً تتسع الجلسة الجماعية الواحدة؟",
+        "كم تدفعون للمدرب عن الجلسة الخاصة؟"
+      ]
+    }
+  }
+}

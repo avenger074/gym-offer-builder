@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "profile": {
+    "gymName": "Circles Health and Fitness",
+    "area": "Mohammad Al Zghoul St 11",
+    "monthlyPrice": 50,
+    "capacityUse": null
+  },
+  "logistics": {
+    "cliq": true,
+    "installments": 2,
+    "sessions": "mixed",
+    "slots": [
+      "early",
+      "afterWork"
+    ],
+    "ramadan": true,
+    "corporate": {
+      "enabled": false,
+      "minGroup": 5,
+      "discountPct": 0.1
+    }
+  },
+  "gym": {
+    "f": 0.015,
+    "S_free": 0,
+    "minMarginPct": 0.4,
+    "targetRatio": 3,
+    "C": 7,
+    "H": 9,
+    "g": 0.08,
+    "r": 0.5,
+    "churn": 0.12
+  },
+  "tiers": [
+    {
+      "id": "starter",
+      "P": 75,
+      "W": 6,
+      "S": 0,
+      "M": 50
+    },
+    {
+      "id": "core",
+      "P": 110,
+      "W": 8,
+      "S": 2,
+      "M": 50
+    },
+    {
+      "id": "vip",
+      "P": 200,
+      "W": 8,
+      "S": 10,
+      "M": 60
+    }
+  ],
+  "heroTier": 1,
+  "avatar": {
+    "goal": "fatLoss",
+    "objections": [
+      "noTime",
+      "intimidated",
+      "dontKnow",
+      "eatingOut",
+      "quitBefore",
+      "lateWork",
+      "traffic",
+      "deskPain",
+      "noResults",
+      "price"
+    ]
+  },
+  "value": {
+    "dream": 8,
+    "likelihood": 7,
+    "timeDelay": 4,
+    "effort": 3
+  },
+  "offer": {
+    "deliverables": [
+      "smallGroup",
+      "whatsapp",
+      "plan",
+      "nutrition",
+      "progress",
+      "assessment",
+      "express"
+    ],
+    "bonuses": [
+      "mealOutGuide",
+      "officeMobility",
+      "buddyPass"
+    ],
+    "riskTolerance": "low",
+    "guaranteeId": "conditionalFreeMonth",
+    "scarcity": {
+      "spots": 12,
+      "cohortStart": "2027-01-10",
+      "bonusDeadline": "2027-01-03"
+    },
+    "naming": {
+      "magnet": "newYear",
+      "avatar": "deskPros",
+      "container": "programme"
+    }
+  },
+  "research": {
+    "customerWords": [
+      "Friendly and cozy, not a big-box gym.",
+      "The coaches build a strength and conditioning plan.",
+      "I don't know what to do on the machines.",
+      "I joined before and quit after a few weeks."
+    ],
+    "competitorAds": {
+      "date": "2026-12-08",
+      "notes": "Circles runs no Meta ads; its free first day appears only on its Google post. Nearby chains (Gold's Gym, VEGA) advertise year-end discounts. Nobody offers a programme after the free day."
+    }
+  },
+  "ads": {
+    "desire": {
+      "en": "Feel welcome in a small gym and leave the free day with a plan, not a question mark.",
+      "ar": "أن يشعر بالترحيب في نادٍ صغير ويخرج من اليوم المجاني بخطة، لا بعلامة استفهام."
+    },
+    "usp": {
+      "en": "Your free day ends with an 8-week plan written for you, in a cozy boutique gym where coaches know every member.",
+      "ar": "يومك المجاني ينتهي بخطة 8 أسابيع مكتوبة لك، في نادٍ صغير ودود يعرف مدربوه كل عضو."
+    },
+    "bigIdea": {
+      "en": "One free day. Eight weeks with a plan.",
+      "ar": "يوم مجاني واحد. وثمانية أسابيع بخطة."
+    },
+    "positioning": {
+      "category": {
+        "en": "boutique gym",
+        "ar": "النادي الصغير"
+      },
+      "who": {
+        "en": "desk workers",
+        "ar": "الموظفين"
+      },
+      "need": {
+        "en": "want to be known, not lost in a crowd",
+        "ar": "يريدون أن يُعرفوا، لا أن يضيعوا في الزحمة"
+      }
+    },
+    "firstStep": "freeClass",
+    "radiusKm": 5,
+    "ageMin": 23,
+    "ageMax": 35,
+    "split": {
+      "cold": 50,
+      "warm": 35,
+      "hot": 15
+    },
+    "platforms": [
+      "meta",
+      "googleSearch"
+    ],
+    "leadToMember": 0.2,
+    "hooks": [
+      {
+        "text": "جرّب سيركلز يوم كامل ببلاش، وشوف الجو بنفسك.",
+        "test": true
+      },
+      {
+        "text": "اليوم المجاني بيخلص بخطة 8 أسابيع مكتوبة إلك، مش بسؤال شو بعدين.",
+        "test": true
+      },
+      {
+        "text": "مش جيم كبير وزحمة. جيم صغير ودافي والمدرب بيعرفك بالاسم.",
+        "test": true
+      },
+      {
+        "text": "أول مرة بتفوت جيم؟ ولا يهمك، منمشي معك خطوة خطوة.",
+        "test": false
+      },
+      {
+        "text": "بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.",
+        "test": false
+      },
+      {
+        "text": "المدربين بسيركلز بيبنولك خطة قوة ولياقة على قدّك.",
+        "test": false
+      },
+      {
+        "text": "دوامك من 8 لـ 5 وما ضل وقت؟ 45 دقيقة بس، 3 مرات بالأسبوع.",
+        "test": false
+      },
+      {
+        "text": "اشتركت قبل وبطّلت بعد 3 أسابيع؟ هالمرة في حدا بيتابعك كل أسبوع.",
+        "test": false
+      },
+      {
+        "text": "خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.",
+        "test": false
+      },
+      {
+        "text": "قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.",
+        "test": false
+      },
+      {
+        "text": "بشارع محمد الزغول، جيم بيحسسك إنك بالبيت.",
+        "test": false
+      },
+      {
+        "text": "ما بتحب الزحمة؟ مجموعات صغيرة، وكل واحد إله مكانه.",
+        "test": false
+      },
+      {
+        "text": "مش رياضي؟ ممتاز. هالبرنامج إلك.",
+        "test": false
+      },
+      {
+        "text": "بتتمرن وما في نتيجة؟ منقيس تقدّمك كل أسبوعين عشان تشوف الفرق.",
+        "test": false
+      },
+      {
+        "text": "أزمة السير بتاكل يومك؟ الحصة 45 دقيقة وبس.",
+        "test": false
+      },
+      {
+        "text": "دافع اشتراك شهري وما بتروح؟ هاد أغلى اشتراك بتدفعه.",
+        "test": false
+      },
+      {
+        "text": "إذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.",
+        "test": false
+      },
+      {
+        "text": "12 مقعد بس بالدفعة الجاي، عشان الجو يضل صغير ودافي.",
+        "test": false
+      },
+      {
+        "text": "تعال مع صاحبك، التمرين مع حدا بتعرفه أسهل.",
+        "test": false
+      },
+      {
+        "text": "8 أسابيع بتفرق. بس لازم تبلّش.",
+        "test": false
+      }
+    ],
+    "bodies": [
+      {
+        "stage": "cold",
+        "format": "talkingHead",
+        "text": "إذا بدك تبلّش رياضة بس الجيمات الكبيرة بتضيّعك، سيركلز غير. جيم صغير ودافي، ومدربين بيبنولك خطة قوة ولياقة على قدّك. جرّب يوم كامل ببلاش، وبآخر اليوم منقعد معك ومنكتبلك خطة 8 أسابيع، 3 حصص بالأسبوع، كل حصة 45 دقيقة."
+      },
+      {
+        "stage": "warm",
+        "format": "testimonial",
+        "text": "فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. أول جملة هي اللحظة اللي حسّ فيها إنه الإشي تغيّر، وبعدها القصة من الأول. اللقطة الأولى: العضو بأول يوم مجاني إله. الثانية: مع المدرب وهو بيكتب خطته. الثالثة: بعد الأسابيع الثمانية بنفس الجيم. السؤال اللي بنسأله: ليش ضليت بعد اليوم المجاني؟ ما منعدّل على كلامه وما منذكر أرقام وزن."
+      },
+      {
+        "stage": "hot",
+        "format": "boldStatic",
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. جرّب يومك المجاني وسجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+      }
+    ],
+    "cta": "احجز يومك المجاني، وبآخره منكتبلك خطتك."
+  },
+  "meta": {
+    "slug": "circles",
+    "researchDate": "2026-12-07",
+    "sources": [
+      "https://www.google.com/maps/search/Circles+Health+and+Fitness+Mohammad+Al+Zghoul+Amman/",
+      "https://wowjordan.com/en/listing/circles-health-and-fitness/",
+      "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=JO&q=%22Circles%20Health%22&search_type=keyword_exact_phrase"
+    ],
+    "maps": {
+      "rating": 4.6,
+      "reviews": 214,
+      "url": "https://www.google.com/maps/search/Circles+Health+and+Fitness+Mohammad+Al+Zghoul+Amman/"
+    },
+    "gapTag": "free-day-conversion",
+    "estimated": [
+      "profile.monthlyPrice",
+      "gym.C",
+      "gym.H",
+      "gym.f",
+      "gym.g",
+      "gym.S_free",
+      "gym.r",
+      "gym.churn",
+      "gym.minMarginPct",
+      "gym.targetRatio",
+      "tiers.0.P",
+      "tiers.0.M",
+      "tiers.0.S",
+      "tiers.0.W",
+      "tiers.1.P",
+      "tiers.1.M",
+      "tiers.1.S",
+      "tiers.1.W",
+      "tiers.2.P",
+      "tiers.2.M",
+      "tiers.2.S",
+      "tiers.2.W",
+      "ads.leadToMember"
+    ],
+    "confirmed": [],
+    "fit": {
+      "rating": true,
+      "reviews": true,
+      "format": true,
+      "gap": true,
+      "margin": true
+    }
+  },
+  "pitch": {
+    "area": {
+      "en": "Mohammad Al Zghoul St, West Amman",
+      "ar": "شارع محمد الزغول، غرب عمّان"
+    },
+    "angle": {
+      "en": "Turn free-day visitors into 8-week members with a programme offered at the end of their visit.",
+      "ar": "حوّلوا زوار اليوم المجاني إلى أعضاء لمدة 8 أسابيع ببرنامج يُعرض عليهم في نهاية زيارتهم."
+    },
+    "found": {
+      "en": [
+        "Rated 4.6 from 214 reviews; reviewers describe a friendly, cozy boutique gym.",
+        "Your Google post offers a free first day with no joining fee: the gym floor, a group class or a private session.",
+        "Recent reviews name coaches who build strength and conditioning plans."
+      ],
+      "ar": [
+        "تقييم 4.6 من 214 مراجعة، والمراجعون يصفونه بنادٍ صغير ودود ومريح.",
+        "منشوركم على Google يعرض اليوم الأول مجاناً دون رسوم انتساب: صالة التمرين أو حصة جماعية أو جلسة خاصة.",
+        "مراجعات حديثة تذكر مدربين يضعون خطط القوة واللياقة بالاسم."
+      ]
+    },
+    "opportunity": {
+      "en": [
+        "The free day brings people in; an 8-week programme gives them a reason to stay. Offer it at the end of the free day.",
+        "A boutique feel is what intimidated beginners want, so make \"not a big-box gym\" part of the promise."
+      ],
+      "ar": [
+        "اليوم المجاني يجلب الناس، والبرنامج يعطيهم سبباً للبقاء. اعرضوه في نهاية اليوم المجاني.",
+        "الأجواء الصغيرة الدافئة هي ما يريده المبتدئ المتردد، فاجعلوا «ليس نادياً ضخماً» جزءاً من الوعد."
+      ]
+    },
+    "rollout": {
+      "en": [
+        "Weeks 1–2: confirm prices; train reception to present the programme at the end of every free day.",
+        "Weeks 3–10: run the first cohort; track how many free-day visitors join.",
+        "Weeks 11–13: compare free-day conversion before and after, move finishers to monthly, open cohort 2."
+      ],
+      "ar": [
+        "الأسبوعان 1–2: تأكيد الأسعار، وتدريب الاستقبال على عرض البرنامج في نهاية كل يوم مجاني.",
+        "الأسابيع 3–10: تشغيل الدفعة الأولى، ومتابعة عدد زوار اليوم المجاني الذين ينضمون.",
+        "الأسابيع 11–13: مقارنة نسبة التحويل قبل وبعد، وتحويل الخريجين إلى اشتراك شهري، وفتح الدفعة الثانية."
+      ]
+    },
+    "questions": {
+      "en": [
+        "How many free-day visitors do you get per month, and how many join?",
+        "What is your monthly price?",
+        "What do you pay a coach per private session?"
+      ],
+      "ar": [
+        "كم زائراً لليوم المجاني يأتيكم شهرياً، وكم منهم ينضم؟",
+        "كم سعر الاشتراك الشهري؟",
+        "كم تدفعون للمدرب عن الجلسة الخاصة؟"
+      ]
+    }
+  }
+}
