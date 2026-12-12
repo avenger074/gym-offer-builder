@@ -18,7 +18,7 @@ test('exactly the 10 planned profiles exist', () => {
   assert.deepEqual(fs.readdirSync(DATA).filter((f) => f.endsWith('.json')).sort(), SLUGS.map((s) => `${s}.json`));
 });
 
-test('every profile passes validation (engine, lists, margin floor, CAC, price bands, fit)', () => {
+test('every profile passes validation (engine, lists, CAC, price bands, group size, score)', () => {
   for (const slug of SLUGS) assert.deepEqual(B.validateProfile(load(slug), `${slug}.json`), [], slug);
 });
 
@@ -48,23 +48,60 @@ test('ratings and review counts match the research file', () => {
   }
 });
 
-test('fit score is an even integer 0–10 and matches its components', () => {
+test('score is gym fit (0–5) plus need (0–5), and unknown need points count 0 and are listed to check', () => {
   for (const slug of SLUGS) {
-    const r = B.computeProfile(load(slug));
-    assert.ok(Number.isInteger(r.fit) && r.fit >= 0 && r.fit <= 10 && r.fit % 2 === 0);
-    assert.equal(r.fit, Object.values(r.fitParts).filter(Boolean).length * 2);
+    const p = load(slug);
+    const r = B.computeProfile(p);
+    assert.ok(Number.isInteger(r.fit) && r.fit >= 0 && r.fit <= 10, slug);
+    assert.equal(r.gymScore, B.GYM_KEYS.filter((k) => r.fitParts.gym[k] === true).length, slug);
+    assert.equal(r.needScore, B.NEED_KEYS.filter((k) => r.fitParts.need[k] === true).length, slug);
+    assert.equal(r.fit, r.gymScore + r.needScore, slug);
+    assert.deepEqual(r.toCheck, B.NEED_KEYS.filter((k) => p.meta.fit.need[k] === null), slug);
+    assert.equal(p.meta.fit.need.weakInstagram, null, `${slug}: Instagram was not read, so it stays to check`);
+  }
+  const p = load('change-gym');
+  p.meta.fit.need.weakInstagram = true;
+  assert.equal(B.computeProfile(p).fit, B.computeProfile(load('change-gym')).fit + 1, 'a confirmed need point adds 1');
+});
+
+test('the score stays off the owner-facing pitch pages', () => {
+  const p = load('change-gym');
+  const html = B.renderPitch(p, { en: 'x', ar: 'x' });
+  assert.ok(!html.includes(B.UI.en.needPart + ' ') && !html.includes(B.UI.en.toCheck), 'pitch page must not show the need score');
+});
+
+test('a tier under the minimum margin is flagged, not rejected (the owner decides the margin)', () => {
+  const p = clone(load('change-gym')); p.tiers[2].S = 14;
+  const r = B.computeProfile(p);
+  assert.equal(r.econ[2].flags.belowMinMargin, true);
+  assert.deepEqual(B.validateProfile(p, 'change-gym.json'), []);
+  assert.ok(B.renderPitch(p, { en: 'x', ar: 'x' }).includes(B.UI.en.flag_belowMinMargin));
+});
+
+test('group coach pay is in every profile\'s costs', () => {
+  for (const slug of SLUGS) {
+    const p = load(slug);
+    const r = B.computeProfile(p);
+    r.econ.forEach((x, i) => {
+      const t = p.tiers[i];
+      assert.ok(Math.abs(x.groupCost - p.gym.Hg * p.gym.Gw * t.W / p.gym.groupSize) < 1e-9, `${slug} tier ${i}`);
+      assert.ok(x.groupCost > 0, `${slug} tier ${i}`);
+    });
+    assert.ok(p.offer.scarcity.spots <= p.gym.groupSize, `${slug}: spots fit one group`);
   }
 });
 
 test('validation rejects bad profiles', () => {
   const base = load('change-gym');
   const cases = [
-    ['tier below margin floor', (p) => { p.tiers[2].S = 40; }, /below the gym's minimum margin/],
+    ['spots more than one group', (p) => { p.offer.scarcity.spots = 12; }, /more than one group of 8/],
+    ['group sessions not costed', (p) => { p.gym.Gw = 0; }, /gym\.Gw is 0/],
+    ['unknown need value', (p) => { p.meta.fit.need.noWebsite = 'maybe'; }, /meta\.fit\.need\.noWebsite/],
     ['hero price outside band', (p) => { p.tiers[1].P = 200; }, /hero P/],
     ['continuity outside ±25%', (p) => { p.tiers[0].M = 90; }, /M 90 outside/],
     ['no sources', (p) => { p.meta.sources = []; }, /sources/],
     ['estimate not listed', (p) => { p.meta.estimated = p.meta.estimated.filter((k) => k !== 'gym.C'); }, /missing gym\.C/],
-    ['wrong stored fit', (p) => { p.meta.fit.rating = false; }, /meta\.fit\.rating/],
+    ['wrong stored fit', (p) => { p.meta.fit.gym.rating = false; }, /meta\.fit\.gym\.rating/],
     ['too few objections', (p) => { p.avatar.objections = p.avatar.objections.slice(0, 5); }, /8 objections/],
     ['no Ad Library source', (p) => { p.meta.sources = p.meta.sources.filter((u) => !u.includes('facebook.com/ads/library')); }, /Ad Library/],
     ['19 hooks', (p) => { p.ads.hooks.pop(); }, /ads\.hooks: hooks_count/],

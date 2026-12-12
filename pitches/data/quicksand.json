@@ -30,7 +30,10 @@
     "H": 15,
     "g": 0.06,
     "r": 0.55,
-    "churn": 0.1
+    "churn": 0.1,
+    "Gw": 3,
+    "Hg": 15,
+    "groupSize": 8
   },
   "tiers": [
     {
@@ -94,7 +97,7 @@
     "riskTolerance": "medium",
     "guaranteeId": "conditionalRefund",
     "scarcity": {
-      "spots": 12,
+      "spots": 8,
       "cohortStart": "2027-01-10",
       "bonusDeadline": "2027-01-03"
     },
@@ -227,7 +230,7 @@
         "test": false
       },
       {
-        "text": "12 مقعد بس بدفعة التأسيس.",
+        "text": "8 مقاعد بس بدفعة التأسيس.",
         "test": false
       },
       {
@@ -253,7 +256,7 @@
       {
         "stage": "hot",
         "format": "boldStatic",
-        "text": "دفعة التأسيس الجاي بتبلّش 10 كانون الثاني، الساعة 6 الصبح، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
+        "text": "دفعة التأسيس الجاي بتبلّش 10 كانون الثاني، الساعة 6 الصبح، و8 مقاعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
       }
     ],
     "cta": "احجز فحص InBody المجاني وحصة تعريفية الصبح بكير."
@@ -297,15 +300,27 @@
       "tiers.2.M",
       "tiers.2.S",
       "tiers.2.W",
-      "ads.leadToMember"
+      "ads.leadToMember",
+      "gym.Gw",
+      "gym.Hg",
+      "gym.groupSize"
     ],
     "confirmed": [],
     "fit": {
-      "rating": true,
-      "reviews": true,
-      "format": true,
-      "gap": true,
-      "margin": true
+      "gym": {
+        "rating": true,
+        "reviews": true,
+        "format": true,
+        "noComplaints": false,
+        "lateHours": true
+      },
+      "need": {
+        "noNewMemberAds": true,
+        "noWebsite": false,
+        "weakInstagram": null,
+        "roomToGrow": false,
+        "ownerKnown": null
+      }
     }
   },
   "pitch": {
@@ -345,12 +360,12 @@
     },
     "rollout": {
       "en": [
-        "Weeks 1–2: confirm prices and coach costs, assign one head coach to a 06:00 cohort, open a 12-spot waitlist.",
+        "Weeks 1–2: confirm prices and coach costs, assign one head coach to a 06:00 cohort, open an 8-spot waitlist.",
         "Weeks 3–10: run the first cohort with InBody scans at the start and end; collect 3 video testimonials.",
         "Weeks 11–13: move finishers to membership, open cohort 2 and offer the team pack to 5 nearby offices."
       ],
       "ar": [
-        "الأسبوعان 1–2: تأكيد الأسعار وتكلفة المدربين، وتكليف مدرب رئيسي بدفعة الساعة 06:00، وفتح قائمة انتظار من 12 مقعداً.",
+        "الأسبوعان 1–2: تأكيد الأسعار وتكلفة المدربين، وتكليف مدرب رئيسي بدفعة الساعة 06:00، وفتح قائمة انتظار من 8 مقاعد.",
         "الأسابيع 3–10: تشغيل الدفعة الأولى مع فحص InBody في البداية والنهاية، وجمع 3 شهادات مصورة.",
         "الأسابيع 11–13: تحويل الخريجين إلى عضوية شهرية، وفتح الدفعة الثانية، وعرض باقة الفرق على 5 مكاتب قريبة."
       ]

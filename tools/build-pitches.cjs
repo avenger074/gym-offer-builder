@@ -16,6 +16,8 @@ const SECTIONS = ['cover', 'found', 'opportunity', 'offer', 'campaign', 'economi
 const BRIEF_SECTIONS = ['cover', 'research', 'desire', 'usp', 'bigIdea', 'positioning', 'strategy', 'creative', 'platforms', 'measurement', 'scaling', 'disclaimer'];
 const AD_LIBRARY = /^https:\/\/www\.facebook\.com\/ads\/library\//;
 const PREMIUM = ['quicksand', 'magma'];
+const GYM_KEYS = ['rating', 'reviews', 'format', 'noComplaints', 'lateHours'];
+const NEED_KEYS = ['noNewMemberAds', 'noWebsite', 'weakInstagram', 'roomToGrow', 'ownerKnown'];
 
 // Pitch-page strings (the Offer Builder's own strings stay in content.js)
 const UI = {
@@ -32,10 +34,11 @@ const UI = {
     dream: 'Promise', monthly: 'Estimated current monthly price', assumptions: 'Assumptions used',
     a_C: 'Variable cost / member / month', a_H: 'Coach cost / 1:1 session', a_f: 'Payment fee', a_g: 'Guarantee claim rate',
     a_r: 'Stay on after the programme', a_churn: 'Monthly churn after', a_min: 'Your minimum margin', a_ratio: 'Target LTV:CAC',
+    a_Gw: 'Coached group sessions / week', a_Hg: 'Coach cost / group session', a_groupSize: 'Members per group',
     segment: 'Young professionals (23–35, desk jobs) who are not training today and want to lose weight or build a better physique.',
     indexTitle: 'West Amman gym pitches', gym: 'Gym', area: 'Area', maps: 'Maps rating', offerName: 'Proposed offer',
-    heroPrice: 'Hero price', fit: 'Fit (0–10)', links: 'Files', pitch: 'Pitch', json: 'Tool JSON',
-    indexNote: 'Fit score: +2 each for rating ≥ 4.6, ≥ 150 reviews, an existing coaching or class format, a clear gap the offer fills, and hero margin ≥ 60%. All money figures are estimates until confirmed with the owner.',
+    heroPrice: 'Hero price', fit: 'Score (0–10)', gymPart: 'gym', needPart: 'need', toCheck: 'to check in person', links: 'Files', pitch: 'Pitch', json: 'Tool JSON',
+    indexNote: 'Score = gym fit (5) + need for our services (5), +1 each. Gym fit: rating ≥ 4.6, ≥ 150 reviews, runs coaching or classes, no service complaints in the reviews seen, open until 22:00 or later. Need: no Meta ads aimed at new members, no website or online booking, a weak or quiet Instagram, room for more members, an owner we can reach who decides. Points not yet known count 0 and are listed to check in person. For our own use only: the score is not shown on the pitch pages. All money figures are estimates until confirmed with the owner.',
     flag_belowMinMargin: 'below minimum margin', flag_paybackOnPackage: 'programme alone pays back CAC',
     flag_retentionCapped: 'retention capped at 24 months', flag_negativeLtv: 'negative LTV', reviews: 'reviews',
     campaign: 'How we would advertise it', testHooks: 'First 3 hooks to test (Arabic, Jordanian)', briefLink: 'Open the full campaign brief',
@@ -54,10 +57,11 @@ const UI = {
     dream: 'الوعد', monthly: 'الاشتراك الشهري الحالي (تقديري)', assumptions: 'الافتراضات المستخدمة',
     a_C: 'التكلفة المتغيرة لكل عضو شهرياً', a_H: 'تكلفة المدرب لكل جلسة خاصة', a_f: 'رسوم الدفع', a_g: 'نسبة المطالبة بالضمان',
     a_r: 'نسبة من يستمر بعد البرنامج', a_churn: 'نسبة الإلغاء الشهرية بعدها', a_min: 'أدنى هامش تقبله', a_ratio: 'نسبة LTV:CAC المستهدفة',
+    a_Gw: 'الحصص الجماعية مع مدرب أسبوعياً', a_Hg: 'تكلفة المدرب لكل حصة جماعية', a_groupSize: 'عدد الأعضاء في المجموعة',
     segment: 'الموظفون الشباب (23–35 عاماً، أعمال مكتبية) الذين لا يتمرنون حالياً ويريدون إنقاص الوزن أو بناء جسم أفضل.',
     indexTitle: 'عروض نوادي غرب عمّان', gym: 'النادي', area: 'المنطقة', maps: 'تقييم الخرائط', offerName: 'العرض المقترح',
-    heroPrice: 'سعر الفئة المقترحة', fit: 'الملاءمة (0–10)', links: 'الملفات', pitch: 'العرض التقديمي', json: 'ملف الأداة',
-    indexNote: 'مؤشر الملاءمة: +2 لكل من: تقييم 4.6 أو أعلى، 150 مراجعة أو أكثر، وجود تدريب أو حصص قائمة، فجوة واضحة يسدها العرض، وهامش 60٪ أو أكثر للفئة المقترحة. جميع الأرقام المالية تقديرية حتى يؤكدها صاحب النادي.',
+    heroPrice: 'سعر الفئة المقترحة', fit: 'التقييم (0–10)', gymPart: 'النادي', needPart: 'الحاجة', toCheck: 'للتحقق شخصياً', links: 'الملفات', pitch: 'العرض التقديمي', json: 'ملف الأداة',
+    indexNote: 'التقييم = ملاءمة النادي (5) + حاجته لخدماتنا (5)، بنقطة لكل بند. ملاءمة النادي: تقييم 4.6 أو أعلى، 150 مراجعة أو أكثر، تدريب أو حصص قائمة، لا شكاوى من الخدمة في المراجعات التي قرأناها، ومفتوح حتى 22:00 أو بعدها. الحاجة: لا إعلانات على ميتا موجهة لأعضاء جدد، لا موقع إلكتروني أو حجز عبر الإنترنت، حساب إنستغرام ضعيف أو غير نشط، مجال لأعضاء جدد، وصاحب قرار يمكن الوصول إليه. البنود غير المعروفة بعد تُحسب صفراً وتُذكر للتحقق شخصياً. للاستخدام الداخلي فقط: لا يظهر التقييم في صفحات العروض. جميع الأرقام المالية تقديرية حتى يؤكدها صاحب النادي.',
     flag_belowMinMargin: 'أقل من الهامش الأدنى', flag_paybackOnPackage: 'البرنامج وحده يغطي تكلفة الاكتساب',
     flag_retentionCapped: 'الاستمرار محدود بـ 24 شهراً', flag_negativeLtv: 'قيمة دائمة سالبة', reviews: 'مراجعة',
     campaign: 'كيف سنعلن عنه', testHooks: 'أول 3 خطافات للاختبار (باللهجة الأردنية)', briefLink: 'افتح ملخص الحملة كاملاً',
@@ -104,17 +108,26 @@ function computeProfile(p) {
   const vs = E.valueScore(p.value);
   const m = p.meta || {};
   const maps = m.maps || {};
+  // Score = gym fit (5) + need for our services (5). Need points can be null (not known yet: check in person).
+  const sf = isObj(m.fit) ? m.fit : {};
+  const fg = isObj(sf.gym) ? sf.gym : {};
+  const fn = isObj(sf.need) ? sf.need : {};
   const fitParts = {
-    rating: typeof maps.rating === 'number' && maps.rating >= 4.6,
-    reviews: typeof maps.reviews === 'number' && maps.reviews >= 150,
-    format: !!(m.fit && m.fit.format),
-    gap: !!(m.fit && m.fit.gap && typeof m.gapTag === 'string' && m.gapTag && p.pitch && bilingual(p.pitch.angle)),
-    margin: !!(hero && hero.valid && hero.packageMarginPct >= 0.6)
+    gym: {
+      rating: typeof maps.rating === 'number' && maps.rating >= 4.6,
+      reviews: typeof maps.reviews === 'number' && maps.reviews >= 150,
+      format: fg.format === true, noComplaints: fg.noComplaints === true, lateHours: fg.lateHours === true
+    },
+    need: {}
   };
-  const fit = Object.values(fitParts).filter(Boolean).length * 2;
+  for (const k of NEED_KEYS) fitParts.need[k] = fn[k] === true ? true : fn[k] === false ? false : null;
+  const gymScore = Object.values(fitParts.gym).filter((v) => v === true).length;
+  const needScore = Object.values(fitParts.need).filter((v) => v === true).length;
+  const toCheck = NEED_KEYS.filter((k) => fitParts.need[k] === null);
+  const fit = gymScore + needScore;
   const ads = p.ads || {};
   const targets = E.campaignTargets(hero, { leadToMember: ads.leadToMember, spots: p.offer && p.offer.scarcity && p.offer.scarcity.spots, split: ads.split });
-  return { econ, hero, vs, fitParts, fit, targets };
+  return { econ, hero, vs, fitParts, fit, gymScore, needScore, toCheck, targets };
 }
 
 function validateProfile(p, fileName) {
@@ -132,7 +145,7 @@ function validateProfile(p, fileName) {
   else if (!m.sources.some((u) => AD_LIBRARY.test(u))) e('meta.sources needs the gym\'s Meta Ad Library URL');
   if (!Array.isArray(m.confirmed)) e('meta.confirmed must be an array');
   if (!isObj(m.maps) || typeof m.maps.rating !== 'number' || typeof m.maps.reviews !== 'number' || !/^https:\/\//.test(m.maps.url || '')) e('meta.maps {rating, reviews, url} required');
-  const mustEstimate = ['profile.monthlyPrice', 'gym.C', 'gym.H', 'gym.f', 'gym.g', 'gym.S_free', 'gym.r', 'gym.churn', 'gym.minMarginPct', 'gym.targetRatio']
+  const mustEstimate = ['profile.monthlyPrice', 'gym.C', 'gym.H', 'gym.f', 'gym.g', 'gym.S_free', 'gym.r', 'gym.churn', 'gym.minMarginPct', 'gym.targetRatio', 'gym.Gw', 'gym.Hg', 'gym.groupSize']
     .concat(...p.tiers.map((t, i) => ['P', 'M', 'S', 'W'].map((f) => `tiers.${i}.${f}`)));
   if (!Array.isArray(m.estimated)) e('meta.estimated must be an array');
   else for (const k of mustEstimate) if (!m.estimated.includes(k) && !(m.confirmed || []).includes(k)) e(`meta.estimated missing ${k}`);
@@ -171,10 +184,13 @@ function validateProfile(p, fileName) {
 
   const r = computeProfile(p);
   r.econ.forEach((x, i) => {
+    // A tier below the gym's minimum margin is shown with a flag, not rejected: the owner decides the margin.
     if (!x.valid) e(`tier ${i} invalid: ${JSON.stringify(x.errors)}`);
-    else if (x.flags.belowMinMargin) e(`tier ${i} below the gym's minimum margin (${(x.packageMarginPct * 100).toFixed(1)}%)`);
   });
   if (!r.vs.valid) e('value score invalid');
+  if ((p.offer.deliverables || []).includes('smallGroup') && !(p.gym.Gw > 0)) e('offer includes small-group sessions but gym.Gw is 0, so their coach pay is not costed');
+  const spots = p.offer.scarcity && p.offer.scarcity.spots;
+  if (p.gym.Gw > 0 && typeof spots === 'number' && spots > p.gym.groupSize) e(`spots ${spots} is more than one group of ${p.gym.groupSize}`);
   if (r.hero && r.hero.valid && r.hero.allowableCac < 15) e(`hero allowable CAC ${r.hero.allowableCac.toFixed(2)} < 15`);
   if (!r.targets.valid) e(`campaign targets invalid: ${JSON.stringify(r.targets.errors)}`);
 
@@ -187,10 +203,14 @@ function validateProfile(p, fileName) {
   if (!(hp >= 1.6 * mp && hp <= 2.6 * mp)) e(`hero P ${hp} outside 1.6–2.6 × ${mp}`);
   p.tiers.forEach((t, i) => { if (t.M > 0 && (t.M < 0.75 * mp || t.M > 1.25 * mp)) e(`tier ${i} M ${t.M} outside ±25% of ${mp}`); });
 
-  // stored fit components must match the computed ones where they are derivable
-  const f = m.fit || {};
-  for (const k of ['rating', 'reviews', 'margin']) if (f[k] !== r.fitParts[k]) e(`meta.fit.${k} is ${f[k]} but computes to ${r.fitParts[k]}`);
-  if (typeof f.format !== 'boolean' || typeof f.gap !== 'boolean') e('meta.fit.format and meta.fit.gap must be booleans');
+  // stored score parts: gym points are booleans (rating and reviews must match meta.maps); need points are true, false or null
+  const f = isObj(m.fit) ? m.fit : {};
+  if (!isObj(f.gym) || !isObj(f.need)) e('meta.fit needs {gym, need}');
+  else {
+    for (const k of GYM_KEYS) if (typeof f.gym[k] !== 'boolean') e(`meta.fit.gym.${k} must be a boolean`);
+    for (const k of ['rating', 'reviews']) if (f.gym[k] !== r.fitParts.gym[k]) e(`meta.fit.gym.${k} is ${f.gym[k]} but computes to ${r.fitParts.gym[k]}`);
+    for (const k of NEED_KEYS) if (!(k in f.need) || !(f.need[k] === true || f.need[k] === false || f.need[k] === null)) e(`meta.fit.need.${k} must be true, false or null`);
+  }
   return errs;
 }
 
@@ -242,6 +262,7 @@ function renderLang(p, r, lg, by) {
   const gy = p.gym;
   const assumptions = [['a_C', money(gy.C, lg)], ['a_H', money(gy.H, lg)], ['a_f', pct(gy.f, lg)], ['a_g', pct(gy.g, lg)],
     ['a_r', pct(gy.r, lg)], ['a_churn', pct(gy.churn, lg)], ['a_min', pct(gy.minMarginPct, lg)], ['a_ratio', `${gy.targetRatio}:1`]]
+    .concat(gy.Gw > 0 ? [['a_Gw', String(gy.Gw)], ['a_Hg', money(gy.Hg, lg)], ['a_groupSize', String(gy.groupSize)]] : [])
     .map(([k, v]) => `<li>${s(k)}: <strong>${esc(v)}</strong></li>`).join('');
   const sources = m.sources.map((u2, i) => `<a href="${esc(u2)}" rel="noopener">${s('source')} ${i + 1}</a>`).join(' · ');
 
@@ -407,14 +428,15 @@ function renderPitch(p, by) {
 }
 
 function renderIndex(profiles) {
-  const rows = profiles.map((p) => ({ p, r: computeProfile(p) })).sort((a, b) => b.r.fit - a.r.fit || a.p.meta.slug.localeCompare(b.p.meta.slug));
+  const rows = profiles.map((p) => ({ p, r: computeProfile(p) }))
+    .sort((a, b) => b.r.fit - a.r.fit || b.r.needScore - a.r.needScore || a.p.meta.slug.localeCompare(b.p.meta.slug));
   const body = {};
   for (const lg of LANGS) {
     const u = UI[lg];
     body[lg] = `<section data-section="cover" class="cover"><h1>${esc(u.indexTitle)}</h1><p class="small">${esc(u.indexNote)}</p></section>
 <table class="econ index"><thead><tr><th>${esc(u.gym)}</th><th>${esc(u.area)}</th><th>${esc(u.maps)}</th><th>${esc(u.offerName)}</th><th>${esc(u.heroPrice)}</th><th>${esc(u.ltv)}</th><th>${esc(u.cac)}</th><th>${esc(u.fit)}</th><th>${esc(u.links)}</th></tr></thead><tbody>
 ${rows.map(({ p, r }) => `<tr><td><strong>${esc(p.profile.gymName)}</strong></td><td>${esc(p.pitch.area[lg])}</td><td class="num">${p.meta.maps.rating} (${p.meta.maps.reviews})</td><td>${esc(offerName(p, lg))}</td>` +
-  `<td class="num">${money(p.tiers[p.heroTier].P, lg)}</td><td class="num">${money(r.hero.ltv, lg)}</td><td class="num">${money(r.hero.allowableCac, lg)}</td><td class="num"><strong>${r.fit}</strong></td>` +
+  `<td class="num">${money(p.tiers[p.heroTier].P, lg)}</td><td class="num">${money(r.hero.ltv, lg)}</td><td class="num">${money(r.hero.allowableCac, lg)}</td><td class="num"><strong>${r.fit}</strong><br><span class="small">${esc(u.gymPart)} ${r.gymScore}/5 · ${esc(u.needPart)} ${r.needScore}/5${r.toCheck.length ? ` · ${r.toCheck.length} ${esc(u.toCheck)}` : ''}</span></td>` +
   `<td><a href="${esc(p.meta.slug)}.html${lg === 'ar' ? '?lang=ar' : ''}">${esc(u.pitch)}</a> · <a href="briefs/${esc(p.meta.slug)}.html${lg === 'ar' ? '?lang=ar' : ''}">${esc(u.brief)}</a> · <a href="data/${esc(p.meta.slug)}.json">${esc(u.json)}</a></td></tr>`).join('\n')}
 </tbody></table>
 <p data-section="disclaimer" class="disclaimer">${esc(L(C.DISCLAIMER, lg))}</p>`;
@@ -448,7 +470,7 @@ function build({ dataDir = path.join(ROOT, 'pitches', 'data'), outDir = path.joi
   return { ok: true, errors: [], written, profiles: loaded.map((x) => x.data) };
 }
 
-module.exports = { validateProfile, computeProfile, renderPitch, renderBrief, renderIndex, build, SECTIONS, BRIEF_SECTIONS, UI };
+module.exports = { validateProfile, computeProfile, renderPitch, renderBrief, renderIndex, build, SECTIONS, BRIEF_SECTIONS, UI, GYM_KEYS, NEED_KEYS };
 
 if (require.main === module) {
   const args = process.argv.slice(2);

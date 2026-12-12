@@ -30,7 +30,10 @@
     "H": 8,
     "g": 0.08,
     "r": 0.5,
-    "churn": 0.12
+    "churn": 0.12,
+    "Gw": 3,
+    "Hg": 8,
+    "groupSize": 8
   },
   "tiers": [
     {
@@ -95,7 +98,7 @@
     "riskTolerance": "low",
     "guaranteeId": "conditionalFreeMonth",
     "scarcity": {
-      "spots": 12,
+      "spots": 8,
       "cohortStart": "2027-01-10",
       "bonusDeadline": "2027-01-03"
     },
@@ -196,7 +199,7 @@
         "test": false
       },
       {
-        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من مطاعم عمّان.",
         "test": false
       },
       {
@@ -228,7 +231,7 @@
         "test": false
       },
       {
-        "text": "12 مقعد بس بالدفعة، عشان المدرب يلحق على كل واحد.",
+        "text": "8 مقاعد بس بالدفعة، عشان المدرب يلحق على كل واحد.",
         "test": false
       },
       {
@@ -254,7 +257,7 @@
       {
         "stage": "hot",
         "format": "boldStatic",
-        "text": "دفعة المبتدئين الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+        "text": "دفعة المبتدئين الجاي بتبلّش 10 كانون الثاني، و8 مقاعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
       }
     ],
     "cta": "احجز حصتك الأولى المجانية مع المدرب، المقاعد محدودة."
@@ -296,15 +299,27 @@
       "tiers.2.M",
       "tiers.2.S",
       "tiers.2.W",
-      "ads.leadToMember"
+      "ads.leadToMember",
+      "gym.Gw",
+      "gym.Hg",
+      "gym.groupSize"
     ],
     "confirmed": [],
     "fit": {
-      "rating": true,
-      "reviews": false,
-      "format": true,
-      "gap": true,
-      "margin": true
+      "gym": {
+        "rating": true,
+        "reviews": false,
+        "format": true,
+        "noComplaints": true,
+        "lateHours": false
+      },
+      "need": {
+        "noNewMemberAds": true,
+        "noWebsite": true,
+        "weakInstagram": null,
+        "roomToGrow": null,
+        "ownerKnown": null
+      }
     }
   },
   "pitch": {
@@ -342,12 +357,12 @@
     },
     "rollout": {
       "en": [
-        "Weeks 1–2: confirm prices, film a 30-second coach introduction for first-timers, open 12 spots.",
+        "Weeks 1–2: confirm prices, film a 30-second coach introduction for first-timers, open 8 spots.",
         "Weeks 3–10: run the cohort; a weekly WhatsApp check-in from the coach; InBody at start and end.",
         "Weeks 11–13: share 3 member stories on Instagram, move finishers to monthly, open cohort 2."
       ],
       "ar": [
-        "الأسبوعان 1–2: تأكيد الأسعار، وتصوير تعريف بالمدرب مدته 30 ثانية للمبتدئين، وفتح 12 مقعداً.",
+        "الأسبوعان 1–2: تأكيد الأسعار، وتصوير تعريف بالمدرب مدته 30 ثانية للمبتدئين، وفتح 8 مقاعد.",
         "الأسابيع 3–10: تشغيل الدفعة مع متابعة أسبوعية من المدرب عبر واتساب، وفحص InBody في البداية والنهاية.",
         "الأسابيع 11–13: نشر 3 قصص أعضاء على إنستغرام، وتحويل الخريجين إلى اشتراك شهري، وفتح الدفعة الثانية."
       ]

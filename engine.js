@@ -55,6 +55,16 @@
     checkNumber(e, 'r', gym.r, RATE);
     checkNumber(e, 'minMarginPct', gym.minMarginPct, RATE);
     checkNumber(e, 'targetRatio', gym.targetRatio, { exclusiveMin: 0, max: 20, maxCode: 'too_large' });
+    // coached group sessions: optional (older profiles have none), costed per member when present
+    var Gw = gym.Gw === undefined ? 0 : gym.Gw;
+    checkNumber(e, 'Gw', Gw, { min: 0, max: 14, maxCode: 'too_large' });
+    if (typeof Gw === 'number' && Number.isFinite(Gw) && Gw > 0) {
+      checkNumber(e, 'Hg', gym.Hg, MONEY);
+      checkNumber(e, 'groupSize', gym.groupSize, { min: 1, max: 100, maxCode: 'too_large' });
+      if (typeof gym.groupSize === 'number' && Number.isFinite(gym.groupSize) && gym.groupSize >= 1 && !Number.isInteger(gym.groupSize)) {
+        e.push({ field: 'groupSize', code: 'not_integer' });
+      }
+    }
     if (REMEDIES.indexOf(gym.remedy) === -1) e.push({ field: 'remedy', code: 'invalid_remedy' });
     // churn only matters when there is continuity revenue
     var rOk = typeof gym.r === 'number' && Number.isFinite(gym.r);
@@ -77,7 +87,10 @@
     var remedy = gym.remedy;
 
     var packageMonths = W / WEEKS_PER_MONTH;
-    var packageCost = C * packageMonths + H * S + f * P;
+    // each member's share of the coach's pay for the group sessions in the programme
+    var Gw = gym.Gw === undefined ? 0 : gym.Gw;
+    var groupCost = Gw > 0 ? (gym.Hg * Gw * W) / gym.groupSize : 0;
+    var packageCost = C * packageMonths + H * S + groupCost + f * P;
     var remedyCost = remedy === 'refund' ? P
       : remedy === 'freeMonth' ? C + H * S_free
       : 0;
@@ -100,6 +113,7 @@
     return {
       valid: true,
       packageCost: packageCost,
+      groupCost: groupCost,
       guaranteeCost: guaranteeCost,
       packageMargin: packageMargin,
       packageMarginPct: packageMarginPct,

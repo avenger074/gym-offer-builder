@@ -30,7 +30,10 @@
     "H": 9,
     "g": 0.08,
     "r": 0.5,
-    "churn": 0.12
+    "churn": 0.12,
+    "Gw": 3,
+    "Hg": 9,
+    "groupSize": 8
   },
   "tiers": [
     {
@@ -95,7 +98,7 @@
     "riskTolerance": "low",
     "guaranteeId": "conditionalFreeMonth",
     "scarcity": {
-      "spots": 12,
+      "spots": 8,
       "cohortStart": "2027-01-10",
       "bonusDeadline": "2027-01-03"
     },
@@ -228,7 +231,7 @@
         "test": false
       },
       {
-        "text": "12 مقعد بس بالدفعة الجاي.",
+        "text": "8 مقاعد بس بالدفعة الجاي.",
         "test": false
       },
       {
@@ -254,7 +257,7 @@
       {
         "stage": "hot",
         "format": "boldStatic",
-        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. جرّب 3 أيام، وسجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و8 مقاعد بس. جرّب 3 أيام، وسجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا."
       }
     ],
     "cta": "احجز أيامك الثلاثة، وبعدها قرّر إنت."
@@ -296,15 +299,27 @@
       "tiers.2.M",
       "tiers.2.S",
       "tiers.2.W",
-      "ads.leadToMember"
+      "ads.leadToMember",
+      "gym.Gw",
+      "gym.Hg",
+      "gym.groupSize"
     ],
     "confirmed": [],
     "fit": {
-      "rating": false,
-      "reviews": false,
-      "format": true,
-      "gap": true,
-      "margin": true
+      "gym": {
+        "rating": false,
+        "reviews": false,
+        "format": true,
+        "noComplaints": false,
+        "lateHours": true
+      },
+      "need": {
+        "noNewMemberAds": true,
+        "noWebsite": null,
+        "weakInstagram": null,
+        "roomToGrow": null,
+        "ownerKnown": null
+      }
     }
   },
   "pitch": {

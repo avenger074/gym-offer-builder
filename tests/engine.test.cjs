@@ -15,11 +15,12 @@ const finiteDeep = (o) => JSON.stringify(o, (k, v) => {
   return v;
 });
 
-// Hand-calculated independently (Python) from the PLAN.md economics model
+// Hand-calculated independently (Python) from the PLAN.md economics model,
+// including each member's share of coach pay for group sessions (Hg × Gw × W ÷ groupSize)
 const EXPECTED = {
-  starter: { packageMargin: 85.83, packageMarginPct: 0.8669, continuityValue: 110.31, ltv: 196.14, allowableCac: 65.38 },
-  core: { packageMargin: 132.95, packageMarginPct: 0.7427, continuityValue: 151.35, ltv: 284.30, allowableCac: 94.77 },
-  vip: { packageMargin: 216.40, packageMarginPct: 0.6200, continuityValue: 290.90, ltv: 507.29, allowableCac: 169.10 }
+  starter: { packageMargin: 70.08, packageMarginPct: 0.7079, continuityValue: 110.31, ltv: 180.39, allowableCac: 60.13 },
+  core: { packageMargin: 111.95, packageMarginPct: 0.6254, continuityValue: 151.35, ltv: 263.30, allowableCac: 87.77 },
+  vip: { packageMargin: 195.40, packageMarginPct: 0.5599, continuityValue: 290.90, ltv: 486.29, allowableCac: 162.10 }
 };
 
 test('example gym tiers match hand-calculated economics', () => {
@@ -61,6 +62,29 @@ test('guarantee cost per remedy, deducted once from the package', () => {
   const withM = E.tierEconomics({ P: 200, W: 8, S: 0, M: 45 }, exGym({ remedy: 'refund', g: 0.1 }));
   const withM0 = E.tierEconomics({ P: 200, W: 8, S: 0, M: 45 }, exGym({ remedy: 'none', g: 0 }));
   near(withM.continuityValue, withM0.continuityValue, 'continuity unaffected by guarantee');
+});
+
+test('group sessions cost each member a share of the coach pay', () => {
+  const tier = { P: 200, W: 8, S: 0, M: 0 };
+  const none = E.tierEconomics(tier, exGym({ Gw: 0 }));
+  const grp = E.tierEconomics(tier, exGym({ Gw: 3, Hg: 10, groupSize: 8 }));
+  near(none.groupCost, 0, 'no group sessions, no cost');
+  near(grp.groupCost, 10 * 3 * 8 / 8, 'Hg × Gw × W ÷ groupSize');
+  near(none.packageMargin - grp.packageMargin, 30, 'deducted once from the package');
+  near(grp.continuityValue, none.continuityValue, 'continuity unaffected');
+  // older profiles without the group fields still work and cost nothing extra
+  const legacy = Object.assign({}, exGym());
+  delete legacy.Gw; delete legacy.Hg; delete legacy.groupSize;
+  const old = E.tierEconomics(tier, legacy);
+  assert.equal(old.valid, true);
+  near(old.groupCost, 0, 'legacy profile');
+  for (const [over, field] of [[{ Gw: -1 }, 'Gw'], [{ Gw: 15 }, 'Gw'], [{ Gw: 3, Hg: null }, 'Hg'],
+    [{ Gw: 3, groupSize: 0 }, 'groupSize'], [{ Gw: 3, groupSize: 2.5 }, 'groupSize'], [{ Gw: 3, Hg: Infinity }, 'Hg']]) {
+    const r = E.tierEconomics(tier, exGym(over));
+    assert.equal(r.valid, false, JSON.stringify(over));
+    assert.ok(r.errors.some((e) => e.field === field), `${field}: ${JSON.stringify(r.errors)}`);
+    finiteDeep(r);
+  }
 });
 
 test('payment fee applies to package and continuity', () => {
@@ -192,16 +216,16 @@ const heroEx = () => E.tierEconomics(EX.tiers[EX.heroTier], Object.assign({}, EX
 const targetsIn = () => ({ leadToMember: EX.ads.leadToMember, spots: EX.offer.scarcity.spots, split: EX.ads.split });
 
 test('campaignTargets: hand-calculated for the example gym', () => {
-  // hero = core: allowable CAC 94.77 (see tierEconomics test); leadToMember 20%; 12 spots; split 60/30/10
+  // hero = core: allowable CAC 87.77 (see tierEconomics test); leadToMember 20%; 8 spots (one group); split 60/30/10
   const r = E.campaignTargets(heroEx(), targetsIn());
   assert.equal(r.valid, true);
-  assert.equal(r.targetCpa.toFixed(2), '94.77');
-  assert.equal(r.maxCpl.toFixed(2), '18.95');          // 94.7665 × 0.2
-  assert.equal(r.cohortBudget.toFixed(2), '1137.20');  // 94.7665 × 12
-  assert.equal(r.budgetByStage.cold.toFixed(2), '682.32');
-  assert.equal(r.budgetByStage.warm.toFixed(2), '341.16');
-  assert.equal(r.budgetByStage.hot.toFixed(2), '113.72');
-  assert.equal(r.killSpend.toFixed(2), '37.91');       // 2 × max CPL
+  assert.equal(r.targetCpa.toFixed(2), '87.77');
+  assert.equal(r.maxCpl.toFixed(2), '17.55');          // 87.7665 × 0.2
+  assert.equal(r.cohortBudget.toFixed(2), '702.13');   // 87.7665 × 8
+  assert.equal(r.budgetByStage.cold.toFixed(2), '421.28');
+  assert.equal(r.budgetByStage.warm.toFixed(2), '210.64');
+  assert.equal(r.budgetByStage.hot.toFixed(2), '70.21');
+  assert.equal(r.killSpend.toFixed(2), '35.11');       // 2 × max CPL
   assert.equal(r.hookRateMin, 0.25);
   assert.equal(r.frequencyMax, 3);
 });
