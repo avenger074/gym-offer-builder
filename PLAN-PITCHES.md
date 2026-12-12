@@ -129,3 +129,10 @@ Every one of these is listed in `meta.estimated`.
 4. **Print check** (no headless Chrome or Edge is installed): in the browser pane, apply the `@media print` rules to the screen at A4 content width (≈ 718 px), measure the printed height and assert ≤ 2 × 1047 px for each language on 3 pages. Then run the same check on every page with a JS loop.
 5. Import `pitches/data/magma.json` into the Offer Builder. Check that the tool's tier numbers equal the numbers on the pitch page.
 6. A fresh Codex inspection of all new and changed files against this plan.
+
+## Changes, 2026-12-12 (after the consultant's review)
+- **Score:** the 0–10 fit score now rates gym fit (5) and need for our services (5); see `research/west-amman-gyms.md`. It shows only on `pitches/index.html`. Unknown need points are `null` and listed to check in person.
+- **Group coach pay is costed:** `engine.js` adds each member's share of coach pay for group sessions, `Hg × Gw × W ÷ groupSize`, to the package cost. New gym fields `Gw` (coached group sessions per week), `Hg` (coach cost per group session) and `groupSize`, all estimates. Profiles without them cost nothing extra, so older JSON files still load.
+- **Margins are the owner's call:** a tier under `minMarginPct` is now flagged on the page instead of failing the build. This replaces acceptance criterion 2's margin-floor rule.
+- **Group size:** cohorts are 8 spots, one coached group of 8. The build rejects more spots than one group holds.
+- **Eating-out guide:** the copy no longer promises 30 restaurants; the guide is still to be written.

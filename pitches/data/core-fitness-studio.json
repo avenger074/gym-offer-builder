@@ -30,7 +30,10 @@
     "H": 10,
     "g": 0.06,
     "r": 0.55,
-    "churn": 0.1
+    "churn": 0.1,
+    "Gw": 3,
+    "Hg": 10,
+    "groupSize": 8
   },
   "tiers": [
     {
@@ -293,15 +296,27 @@
       "tiers.2.M",
       "tiers.2.S",
       "tiers.2.W",
-      "ads.leadToMember"
+      "ads.leadToMember",
+      "gym.Gw",
+      "gym.Hg",
+      "gym.groupSize"
     ],
     "confirmed": [],
     "fit": {
-      "rating": true,
-      "reviews": false,
-      "format": true,
-      "gap": true,
-      "margin": true
+      "gym": {
+        "rating": true,
+        "reviews": false,
+        "format": true,
+        "noComplaints": true,
+        "lateHours": false
+      },
+      "need": {
+        "noNewMemberAds": true,
+        "noWebsite": null,
+        "weakInstagram": null,
+        "roomToGrow": null,
+        "ownerKnown": null
+      }
     }
   },
   "pitch": {

@@ -60,3 +60,27 @@ VEGA Fitness Clubs Khalda was dropped. Its recent reviews describe old equipment
 - Instagram was not read; it needs a login.
 - The amman-now.com directory refused automated access (HTTP 429).
 - Review themes come from the few reviews shown, not the full review base.
+
+## Need/fit score (added 2026-12-12)
+The score is out of 10: gym fit (5) + need for our services (5), 1 point each. It lives in each profile's `meta.fit` and is shown only on `pitches/index.html`, for our own use. A need point that isn't known yet is `null`: it counts 0 and is listed "to check in person".
+
+**Gym fit:** rating ≥ 4.6 · ≥ 150 reviews · runs coaching or classes · no service complaints in the reviews seen · open until 22:00 or later.
+**Need:** no Meta ads aimed at new members (none, or only discount or member-event ads) · no website or online booking · a weak or quiet Instagram · room for more members · an owner we can reach who decides.
+
+| Gym | Score | Gym | Need | Evidence for the points set | To check in person |
+|---|---|---|---|---|---|
+| Ucan fitness | 6 | 5 | 1 | No active Meta ads | website, Instagram, room to grow, owner |
+| Circles | 6 | 5 | 1 | No active Meta ads | website, Instagram, room to grow, owner |
+| Fitness Park | 6 | 5 | 1 | Only a Black Friday discount ad | website, Instagram, room to grow, owner |
+| PROJECT 01 | 6 | 4 | 2 | No active Meta ads; owner (Hamzah) named in reviews | website, Instagram, room to grow |
+| Change Gym | 5 | 3 | 2 | No active Meta ads; Maps links to Instagram, no website; closes 9 PM | Instagram, room to grow, owner |
+| QuickSand | 5 | 4 | 1 | Ads speak only to members; has a website; owner reply mentions crowding (no room to grow); crowding is the complaint | Instagram, owner |
+| Magma | 4 | 4 | 0 | Runs visitor ads; has a website; rating 4.5 | Instagram, room to grow, owner |
+| Kayi fitness | 4 | 4 | 0 | Runs equipment and ladies-branch ads; mixed branch 81 reviews | website, Instagram, room to grow, owner |
+| Core Fitness Studio | 4 | 3 | 1 | No active Meta ads; 43 reviews; closes 9 PM | website, Instagram, room to grow, owner |
+| One II One | 3 | 2 | 1 | No active Meta ads; a review says PTs hover to sell; rating 4.5 | website, Instagram, room to grow, owner |
+
+Every gym's Instagram is still to check, because Instagram needs a login and was not read.
+
+## Bonus still to build
+The "Amman eating-out guide" bonus (what to order at popular restaurants) does not exist yet. The copy no longer promises a number of restaurants. Write the guide before the first cohort starts.

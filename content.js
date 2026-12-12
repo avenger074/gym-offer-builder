@@ -75,7 +75,7 @@
 
   var BONUSES = [
     { id: 'mealOutGuide', value: 20,
-      name: { en: 'Amman eating-out guide: what to order at 30 popular spots', ar: 'دليل المطاعم في عمّان: ماذا تطلب من 30 مطعماً شائعاً' } },
+      name: { en: 'Amman eating-out guide: what to order at popular restaurants', ar: 'دليل المطاعم في عمّان: ماذا تطلب من المطاعم الشائعة' } },
     { id: 'buddyPass', value: 20,
       name: { en: 'Bring-a-colleague pass: 2 free sessions for a friend', ar: 'دعوة زميل: جلستان مجانيتان لصديقك' } },
     { id: 'ramadanPlan', value: 25,
@@ -165,7 +165,7 @@
     { tag: 'dontKnow', text: 'بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.' },
     { tag: 'dontKnow', text: 'زهقت من فيديوهات التمارين عاليوتيوب؟ خلّي مدرب يكتبلك خطتك.' },
     { tag: 'eatingOut', text: 'خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.' },
-    { tag: 'eatingOut', text: 'غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.' },
+    { tag: 'eatingOut', text: 'غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من مطاعم عمّان.' },
     { tag: 'eatingOut', text: 'مش رح نحرمك من المنسف. رح نعلمك كيف توازن.' },
     { tag: 'quitBefore', text: 'اشتركت قبل وبطّلت بعد 3 أسابيع؟ المشكلة مش فيك، ما حدا كان يتابعك.' },
     { tag: 'quitBefore', text: 'كل سنة بتحكي السنة الجاي رح أبلّش؟ يلا هالمرة مع مجموعة بتستناك.' },
@@ -287,6 +287,7 @@
       gymEcon: 'Gym costs and assumptions',
       f_C: 'Variable cost per member per month (JOD)', f_H: 'Coach cost per 1:1 session (JOD)',
       f_f: 'Payment fee (%)', f_g: 'Expected guarantee claim rate (%)', f_S_free: '1:1 sessions in a free month',
+      f_Gw: 'Coached group sessions per week', f_Hg: 'Coach cost per group session (JOD)', f_groupSize: 'Members per group',
       f_r: 'Members who continue after the programme (%)', f_churn: 'Monthly churn of continuing members (%)',
       f_minMarginPct: 'Minimum package margin (%)', f_targetRatio: 'Target LTV:CAC',
       tiers: 'Price tiers', tier: 'Tier', hero: 'Hero', f_P: 'Programme price (JOD)', f_W: 'Weeks', f_S: '1:1 sessions',
@@ -356,6 +357,7 @@
       gymEcon: 'تكاليف النادي والافتراضات',
       f_C: 'التكلفة المتغيرة لكل عضو شهرياً (د.أ)', f_H: 'تكلفة المدرب لكل جلسة خاصة (د.أ)',
       f_f: 'رسوم الدفع (٪)', f_g: 'نسبة المطالبة المتوقعة بالضمان (٪)', f_S_free: 'الجلسات الخاصة في الشهر المجاني',
+      f_Gw: 'الحصص الجماعية مع مدرب أسبوعياً', f_Hg: 'تكلفة المدرب لكل حصة جماعية (د.أ)', f_groupSize: 'عدد الأعضاء في المجموعة',
       f_r: 'نسبة من يستمر بعد البرنامج (٪)', f_churn: 'نسبة الإلغاء الشهرية للمستمرين (٪)',
       f_minMarginPct: 'أدنى هامش للبرنامج (٪)', f_targetRatio: 'نسبة LTV:CAC المستهدفة',
       tiers: 'فئات الأسعار', tier: 'الفئة', hero: 'الأساسية', f_P: 'سعر البرنامج (د.أ)', f_W: 'الأسابيع', f_S: 'جلسات خاصة',
@@ -422,7 +424,7 @@
       cliq: true, installments: 2, sessions: 'both', slots: ['early', 'afterWork'], ramadan: true,
       corporate: { enabled: true, minGroup: 5, discountPct: 0.1 }
     },
-    gym: { C: 8, H: 7, f: 0.015, g: 0.08, S_free: 0, r: 0.5, churn: 0.12, minMarginPct: 0.4, targetRatio: 3 },
+    gym: { C: 8, H: 7, f: 0.015, g: 0.08, S_free: 0, r: 0.5, churn: 0.12, minMarginPct: 0.4, targetRatio: 3, Gw: 3, Hg: 7, groupSize: 8 },
     tiers: [
       { id: 'starter', P: 99, W: 6, S: 0, M: 35 },
       { id: 'core', P: 179, W: 8, S: 4, M: 45 },
@@ -439,7 +441,7 @@
       bonuses: ['mealOutGuide', 'buddyPass', 'officeMobility'],
       riskTolerance: 'low',
       guaranteeId: 'conditionalFreeMonth',
-      scarcity: { spots: 12, cohortStart: '2027-01-10', bonusDeadline: '2027-01-03' },
+      scarcity: { spots: 8, cohortStart: '2027-01-10', bonusDeadline: '2027-01-03' },
       naming: { magnet: 'newYear', avatar: 'deskPros', container: 'challenge' }
     },
     research: {
@@ -479,7 +481,7 @@
         { text: 'خايف تفوت الجيم وما تعرف شو تعمل؟ منمشي معك خطوة خطوة.', test: false },
         { text: 'بتفوت الجيم وبتضلك تلف بين الأجهزة؟ هون في خطة مكتوبة إلك إنت.', test: false },
         { text: 'خلّي شاورما الجمعة. وإحنا منعلمك شو تطلب من باقي المطاعم.', test: false },
-        { text: 'غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.', test: false },
+        { text: 'غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من مطاعم عمّان.', test: false },
         { text: 'كل سنة بتحكي السنة الجاي رح أبلّش؟ يلا هالمرة مع مجموعة بتستناك.', test: false },
         { text: 'دوامك بيخلص متأخر؟ في حصص بعد الدوام وعلى آخر الليل.', test: false },
         { text: 'قعدة المكتب بتتعب الظهر. صحّح قعدتك وإنت بتتمرن.', test: false },
@@ -498,7 +500,7 @@
         { stage: 'warm', format: 'testimonial',
           text: 'فيديو لعضو حقيقي بموافقته المكتوبة، 20 إلى 30 ثانية، بدون نص محفوظ. اللقطة الأولى: العضو على مكتبه. الثانية: أول يوم إله بالنادي. الثالثة: هلأ بعد الأسابيع الثمانية. السؤال اللي بنسأله: شو كان مخوّفك قبل ما تبلّش، وشو تغيّر؟ ما منعدّل على كلامه وما منذكر أرقام وزن.' },
         { stage: 'hot', format: 'boldStatic',
-          text: 'الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.' }
+          text: 'الدفعة الجاي بتبلّش 10 كانون الثاني، و8 مقاعد بس. سجّل قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، الشهر الجاي علينا.' }
       ],
       cta: 'احجز فحص InBody المجاني وجلستك مع المدرب، المقاعد محدودة.'
     }

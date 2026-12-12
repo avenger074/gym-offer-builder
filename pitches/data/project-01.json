@@ -30,7 +30,10 @@
     "H": 10,
     "g": 0.06,
     "r": 0.55,
-    "churn": 0.1
+    "churn": 0.1,
+    "Gw": 3,
+    "Hg": 10,
+    "groupSize": 8
   },
   "tiers": [
     {
@@ -95,7 +98,7 @@
     "riskTolerance": "medium",
     "guaranteeId": "conditionalRefund",
     "scarcity": {
-      "spots": 12,
+      "spots": 8,
       "cohortStart": "2027-01-10",
       "bonusDeadline": "2027-01-03"
     },
@@ -216,7 +219,7 @@
         "test": false
       },
       {
-        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من 30 مطعم بعمّان.",
+        "text": "غداك كل يوم من برّا عشان الشغل؟ منعطيك دليل شو تطلب من مطاعم عمّان.",
         "test": false
       },
       {
@@ -228,7 +231,7 @@
         "test": false
       },
       {
-        "text": "12 مقعد بس بالدفعة، عشان كل واحد ياخد وقته.",
+        "text": "8 مقاعد بس بالدفعة، عشان كل واحد ياخد وقته.",
         "test": false
       },
       {
@@ -254,7 +257,7 @@
       {
         "stage": "hot",
         "format": "boldStatic",
-        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و12 مقعد بس. سجّل بالفورم قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
+        "text": "الدفعة الجاي بتبلّش 10 كانون الثاني، و8 مقاعد بس. سجّل بالفورم قبل 3 كانون الثاني وخذ كل الهدايا ببلاش. وإذا التزمت بالحصص وما شفت تقدّم، بترجعلك مصاريك."
       }
     ],
     "cta": "احجز فحص InBody المجاني، وصاحب الجيم بيستقبلك بنفسه."
@@ -295,15 +298,27 @@
       "tiers.2.M",
       "tiers.2.S",
       "tiers.2.W",
-      "ads.leadToMember"
+      "ads.leadToMember",
+      "gym.Gw",
+      "gym.Hg",
+      "gym.groupSize"
     ],
     "confirmed": [],
     "fit": {
-      "rating": true,
-      "reviews": false,
-      "format": true,
-      "gap": true,
-      "margin": true
+      "gym": {
+        "rating": true,
+        "reviews": false,
+        "format": true,
+        "noComplaints": true,
+        "lateHours": true
+      },
+      "need": {
+        "noNewMemberAds": true,
+        "noWebsite": null,
+        "weakInstagram": null,
+        "roomToGrow": null,
+        "ownerKnown": true
+      }
     }
   },
   "pitch": {
